@@ -1,142 +1,169 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
-    <link rel="stylesheet" href="./style/homePage.css">
-    <link rel='stylesheet'href='https://fonts.googleapis.com/css?family=Roboto'>
-</head>
-<body>
+    <link rel="stylesheet" href="./style/homePage.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css?family=Roboto"
+    />
+  </head>
+  <body>
+    <!-- Header -->
     <header id="header">
-        <div class="headerContainer">
-            <div class="headerWrapper">
-                <div class="headerLogo">
-                    <a href="">
-                        <img src="" alt="">
-                    </a>
-                </div>
-                <div class="headerMenu">
-                    <nav class="headerList">
-                        <ul>
-                            <li><a href="">Home</a></li>
-                            <li><a href="">About</a></li>
-                            <li><a href="">Newsfeed</a></li>
-                            <li><a href="">Contact</a></li>
-                        </ul>
-                    </nav>
-                </div>
-            </div>
+      <div class="headerContainer">
+        <div class="headerWrapper">
+          <div class="headerLogo">
+            <a href="">
+              <img src="" alt="" />
+            </a>
+          </div>
+          <div class="headerMenu">
+            <nav class="headerList">
+              <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="">Newsfeed</a></li>
+                <li><a href="">Contact</a></li>
+              </ul>
+            </nav>
+          </div>
         </div>
+      </div>
     </header>
     <div id="scrollingText">
-        <div class="scollingTextContainer">
-            <div class="scrollingTextWrapper">
-
-            </div>
-        </div>
+      <div class="scollingTextContainer">
+        <div class="scrollingTextWrapper"></div>
+      </div>
     </div>
-    <div id="announcements">
-        <div class="announcementContainer">
-            <div class="AnnouncementWrapper">
-                <div class="announcementCards">
 
-                </div>
-                <div class="dynamicLateralScroll">
-                    <span id="pageReact"></span>
-                    <span id="pageReact"></span>
-                    <span id="pageReact"></span>
-                </div>
-            </div>
+    <div id="announcements">
+      <div class="announcementContainer">
+        <div class="AnnouncementWrapper">
+          <div class="announcementCards"></div>
+          <div class="dynamicLateralScroll">
+            <span id="pageReact"></span>
+            <span id="pageReact"></span>
+            <span id="pageReact"></span>
+          </div>
         </div>
+      </div>
     </div>
     <div id="newsFeed">
-        <div class="newsFeedContainer">
-            <div class="newsFeedWrapper">
-                <div class="newsFeedTitle">
-
-                </div>
-            </div>
+      <div class="newsFeedContainer">
+        <div class="newsFeedWrapper">
+          <div class="newsFeedTitle"></div>
         </div>
+      </div>
     </div>
     <div id="calendar">
-        <div class="calendarContainer">
-            <div class="calendarWrapper">
-                <div class="mainCalendar">
-                    <div class="calendarEvents">
-                        <div class="calendarEventsTitle">
-                            <h2>Events</h2>
-                        </div>
-                        <div class="calendarEventSelector">
-                            <select name="eventsView" id="">
-                            <option value="">Month</option>
-                            <option value="">Week</option>
-                            <option value="">Day</option>
-                        </select>
-                        </div>
-                    </div>
-                    <div class="calendarDate">
-                        <div class="currentMonthYear">
-                            <h2 id="monthYear"></h2>
-                            <div class="calendarMonthNav">
-                                <button id="prevMonth">&#10094;</button>
-                                <button id="nextMonth">&#10095;</button>
-                            </div>
-                        </div>
-                            <div class="weekDays">
-                                <span>Mo</span>
-                                <span>Tu</span>
-                                <span>We</span>
-                                <span>Th</span>
-                                <span>Fr</span>
-                                <span>Sa</span>
-                                <span>Su</span>
-                            </div>
-                        <div id="calendarDays">
-
-                        </div>
-                    </div>
-                </div>
+      <div class="calendarContainer">
+        <div class="calendarWrapper">
+          <div class="mainCalendar">
+            <div class="calendarEvents">
+              <div class="calendarEventsTitle">
+                <h2>Events</h2>
+              </div>
+              <div class="calendarEventSelector">
+                <select name="eventsView" id="">
+                  <option value="">Month</option>
+                  <option value="">Week</option>
+                  <option value="">Day</option>
+                </select>
+              </div>
             </div>
+            <div class="calendarDate">
+              <div class="currentMonthYear">
+                <h2 id="monthYear"></h2>
+                <div class="calendarMonthNav">
+                  <button id="prevMonth">&#10094;</button>
+                  <button id="nextMonth">&#10095;</button>
+                </div>
+              </div>
+              <div class="weekDays">
+                <span>Mo</span>
+                <span>Tu</span>
+                <span>We</span>
+                <span>Th</span>
+                <span>Fr</span>
+                <span>Sa</span>
+                <span>Su</span>
+              </div>
+              <div id="calendarDays"></div>
+            </div>
+          </div>
         </div>
+      </div>
     </div>
     <footer id="footer">
-        <div class="footerCotainer">
-            <div class="footerWrapper">
-                <div class="footerTitle">
-                    <h2>Contact Us</h2>
-                </div>
-                <div class="footerContent">
-                    <div class="footerInputs">
-                        <form action="">
-                            <fieldset>
-                                <div class="yourContact">
-                                    <input type="text" name="" id="" placeholder="Juan Dela Cruz">
-                                    <input type="email" name="" id="" placeholder="juan@example.com">
-                                </div>
-                                <div class="yourMessage">
-                                    <input type="text" name="" id="Subject" placeholder="Subject">
-                                    <textarea name="" id="" rows="10" cols="50"></textarea>
-                                </div>
-                                <div class="submitButton">
-                                    <input type="submit" name="" id="submitBtn">
-                                </div>
-                            </fieldset>
-                        </form>
-                    </div>
-                    <div class="footerContacts">
-                        <ul>
-                            <li><a href=""><i class="fa-brands fa-facebook-f"></i>Facebook</a></li>
-                            <li><i class="fa-solid fa-phone"></i>0909 999 9999</li>
-                            <li><a href=""><i class="fa-regular fa-envelope"></i>nexinetwork@outlook.com</a></li>
-                            <li><a href="https://maps.app.goo.gl/SzcF7a7cjjSJKN1Z6"><i class="fa-solid fa-location-dot"></i>4000 Lopez Jaena St, San Pablo City, Laguna</a></li>
-                        </ul>
-                    </div>
-                </div>
+      <div class="footerCotainer">
+        <div class="footerWrapper">
+          <div class="footerTitle">
+            <h2>Contact Us</h2>
+          </div>
+          <div class="footerContent">
+            <div class="footerInputs">
+              <form action="">
+                <fieldset>
+                  <div class="yourContact">
+                    <input
+                      type="text"
+                      name=""
+                      id=""
+                      placeholder="Juan Dela Cruz"
+                    />
+                    <input
+                      type="email"
+                      name=""
+                      id=""
+                      placeholder="juan@example.com"
+                    />
+                  </div>
+                  <div class="yourMessage">
+                    <input
+                      type="text"
+                      name=""
+                      id="Subject"
+                      placeholder="Subject"
+                    />
+                    <textarea name="" id="" rows="10" cols="50"></textarea>
+                  </div>
+                  <div class="submitButton">
+                    <input type="submit" name="" id="submitBtn" />
+                  </div>
+                </fieldset>
+              </form>
             </div>
+            <div class="footerContacts">
+              <ul>
+                <li>
+                  <a href=""><i class="fa-brands fa-facebook-f"></i>Facebook</a>
+                </li>
+                <li><i class="fa-solid fa-phone"></i>0909 999 9999</li>
+                <li>
+                  <a href=""
+                    ><i class="fa-regular fa-envelope"></i
+                    >nexinetwork@outlook.com</a
+                  >
+                </li>
+                <li>
+                  <a href="https://maps.app.goo.gl/SzcF7a7cjjSJKN1Z6"
+                    ><i class="fa-solid fa-location-dot"></i>4000 Lopez Jaena
+                    St, San Pablo City, Laguna</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
         </div>
+      </div>
     </footer>
-    <script src="https://kit.fontawesome.com/e75db7a5dd.js" crossorigin="anonymous"></script>
+    <script
+      src="https://kit.fontawesome.com/e75db7a5dd.js"
+      crossorigin="anonymous"
+    ></script>
     <script src="./script/index.js"></script>
-</body>
+  </body>
 </html>
