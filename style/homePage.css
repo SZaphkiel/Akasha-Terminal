@@ -139,7 +139,90 @@ body{
 .headerList ul li a{
     color: white;
 }
+/* Facade page */
+.nexiWrapper{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+}
+.nexiDescription{
+    margin: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+}
+.nexiDescription ul li{
+    margin: 25px;
+}
+.nexiDescription ul li h1{
+    font-weight: 800;
+    font-size: 4.5rem;
+}
+.nexiDescription ul li h2{
+    font-weight: 500;
+    font-size: 3.5rem;
+}
+.nexiDescription ul li a{
+    text-align: center;
+    background-color: var(--innovation);
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+}
+/* Home images */
 
+.nexiImages{
+    display: flex;
+}
+.nexiImages img:first-child{
+    position: relative;
+    top: 100px;
+    left: 0;
+    width: 180px;
+    height: 400px;
+}
+.nexiImages img:nth-child(2){
+    position: relative;
+    top: 50px;
+    left: 20px;
+    width: 180px;
+    height: 300px;
+}
+.nexiImages img:last-child{
+    position:relative;
+    top: 365px;
+    left: -160px;
+    width: 180px;
+    height: 170px;
+}
+/* Announcemnt Cards */
+.announcementWrapper{
+    display: flex;
+    flex-direction: column;
+    padding: 0 50px 0 250px;
+}
+.cardsWrapper{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: flex-start;
+}
+.announcementCards{
+    border: 1px solid black;
+    border-radius: 10px;
+}
+.announcementCards img{
+    max-width: 100%;
+    width: 180px;
+    height: 180px;
+    border-radius: 10px;
+    margin: 10px 0 10px 10px;
+}
+.announcementCards span{
+    rotate: -45deg;
+    position: relative;
+    top: -10px;
+    right:30px
+}
 /* Calendar */
 #calendar{
     display:flex;
@@ -344,11 +427,16 @@ body{
 /* Footer Contacts */
 .footerContacts{
     display:flex;
+    flex-direction: row;
 }
-
+.footerContent{
+    display: flex;
+    flex-direction: row;
+    align-items: start;
+    justify-content: center;
+}
 .footerContacts ul{
     display: flex;
-    align-items: start;
     flex-direction: column;
     gap: 2.5rem;
     color: white;
@@ -358,4 +446,14 @@ body{
 }
 .footerContacts ul li a{
     color:white;
+}
+
+@media screen and (max-width:500px){
+    .footerContent{
+        display: grid;
+        grid-template-columns: 1fr;
+        align-items: center;
+        justify-content: center;
+    }
+
 }
