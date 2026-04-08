@@ -27,11 +27,11 @@ function renderCalendar(){
 
     calendarDays.innerHTML = ""
 
-    for(let i=0;i<firstDay;i++){
+    for(let i = 0; i < firstDay; i++){
         calendarDays.innerHTML += `<div></div>`
     }
 
-    for(let day=1; day<=lastDate; day++){
+    for(let day = 1; day <= lastDate; day++){
 
         const dateKey = `${year}-${month+1}-${day}`
 
