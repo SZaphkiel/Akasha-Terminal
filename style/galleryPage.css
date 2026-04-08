@@ -1,5 +1,4 @@
 /* -------------RESETS------------- */
-/*Resets are used for overwriting default html tag properties*/
 * {
   -webkit-box-sizing: border-box;
   -moz-box-sizing: border-box;
@@ -80,44 +79,38 @@ td {
   scroll-behavior: smooth;
   list-style: none;
 }
+
 html {
   font-size: 62.5%;
   height: 100%;
 }
+
 body {
+  margin: 0;
   color: #2b2b2b;
   font-family: "Poppins", sans-serif;
   font-size: 1.6rem;
   overflow-x: hidden;
   line-height: 1.4;
 }
+
 table {
   border-collapse: collapse;
   border-spacing: 0;
 }
-article,
-aside,
-footer,
-header,
-nav,
-section,
-time {
-  display: block;
-}
+
 a {
   text-decoration: none;
 }
 
 img {
-  width:100px;
-  height:100px;
-  background: url(https://dummyimage.com/100/fff/0011ff.png&text=Image+Not+Found) no-repeat scroll 0 0;
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
+  display: block;
 }
-body{
-    font-family: 'Roboto';
-}
-:root{
 
+:root{
     --integrity: #685BC7;
     --innovation: #1E22AA;
     --impact: #3CDBC0;
@@ -132,46 +125,20 @@ body{
     align-items: center;
     justify-content: space-around;
 }
+
 .headerList ul{
     display: flex;
     flex-direction: row;
     gap: 1.2rem;
 }
+
 .headerList ul li a{
     color: white;
 }
-/* Facade page */
-.nexiWrapper{
-    display: grid;
-    grid-template-columns: 2fr 1fr;
-}
-.nexiDescription{
-    margin: 100px;
-    display: flex;
-    align-items: center;
-    justify-content: start;
-}
-.nexiDescription ul li{
-    margin: 25px;
-}
-.nexiDescription ul li h1{
-    font-weight: 800;
-    font-size: 4.5rem;
-}
-.nexiDescription ul li h2{
-    font-weight: 500;
-    font-size: 3.5rem;
-}
-.nexiDescription ul li a{
-    text-align: center;
-    background-color: var(--innovation);
-    color: white;
-    padding: 10px;
-    border-radius: 8px;
-}
-/* About Section */
+
 .about {
   height: 300px;
+  margin-top: 0;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -184,10 +151,8 @@ body{
     linear-gradient(160deg, #2e3192 0%, #1b2bbf 45%, #2e3192 100%);
 }
 
-
 .about h1 {
   font-size: 68px;
-  font-style: bold;
   font-weight: 600;
   margin-bottom: 10px;
 }
@@ -219,13 +184,7 @@ body{
     letter-spacing: 0.2rem;
 }
 
-#bulletOne {
-    color: var(--innovation);
-    font-weight: 900;
-    font-size: 18px;
-    letter-spacing: 0.2rem;
-}
-
+#bulletOne,
 #bulletTwo {
     color: var(--innovation);
     font-weight: 900;
@@ -233,58 +192,79 @@ body{
     letter-spacing: 0.2rem;
 }
 
-.cards {
-  display: flex;
-  justify-content: center;
-  gap: 30px;
-  padding: 50px 20px;
-  background: white;
-  flex-wrap: wrap;
+/* -------------GALLERY------------- */
+
+section {
+  margin-top: 30px;
 }
 
-.card {
-  background: #6c63ff;
+table {
+  margin: 20px auto;
+  background-color: #1E22AA;
+  border: 2px solid white;
+  width: 80%;
   color: white;
-  padding: 30px;
-  border-radius: 10px;
-  width: 350px;
+}
+
+td {
+  border: 2px solid white;
+  background-color: #1E22AA;
   text-align: center;
-  transition: transform 0.3s ease;
+  vertical-align: middle;
+  padding: 10px;
+  color: white;
 }
 
-.card h2 {
-    font-size: 25px;
-    font-style: bold;
-    margin-bottom: 8px;
-}
-
-.card:hover {
-  transform: translateY(-10px);
-}
-
-#teamSection {
-  background: linear-gradient(135deg, #4b0082, #6a0dad);
-  padding: 60px 20px;
-}
-
-.teamContainer {
-  max-width: 1200px;
+/* Images ng Event */
+table img {
   margin: 0 auto;
-  text-align: center;
+  cursor: pointer;
+  transition: transform 0.2s ease;
 }
 
-.teamTitle {
-  font-size: 2.5rem;
-  font-weight: 800;
-  text-style: bold;
-  color: #fff;
-  margin-bottom: 40px;
+table img:hover {
+  transform: scale(1.05);
 }
 
-.teamGrid {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 20px;
+#mainImage {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
 }
 
+/* Thumbnail ng Event */
+#thumbnailContainer table {
+  width: 100%;
+}
+
+#thumbnailContainer img {
+  width: 100%;
+  max-width: 70px;
+  height: auto;
+}
+
+/* Text at Desc. ng Event */
+#eventTitle {
+  font-size: 2rem;
+  font-weight: 700;
+  padding: 10px;
+  color: white;
+}
+
+#eventDesc {
+  padding: 15px;
+  font-size: 1.4rem;
+  color: white;
+}
+
+h2 {
+  font-size: 40px;
+  font-weight: 300;
+  margin-bottom: 10px;
+}
+
+h3 {
+  font-size: 40px;
+  font-weight: 300;
+  margin-bottom: 10px;
+}
