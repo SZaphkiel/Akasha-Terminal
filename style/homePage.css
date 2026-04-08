@@ -129,7 +129,43 @@ body{
 .headerWrapper{
     display: flex;
     align-items: center;
-    justify-content: space-around;
+    justify-content: space-between;
+    position: relative;
+    padding: 0 24px;
+}
+.headerMenu{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-left: auto;
+}
+.menuToggle{
+    display:none;
+    border:none;
+    background:none;
+    cursor:pointer;
+    width:40px;
+    height:40px;
+    padding:0;
+    position: relative;
+}
+.menuToggle span{
+    display:block;
+    width:100%;
+    height:3px;
+    border-radius:999px;
+    background:white;
+    margin:6px 0;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+.headerWrapper.menu-open .menuToggle span:nth-child(1){
+    transform: translateY(9px) rotate(45deg);
+}
+.headerWrapper.menu-open .menuToggle span:nth-child(2){
+    opacity:0;
+}
+.headerWrapper.menu-open .menuToggle span:nth-child(3){
+    transform: translateY(-9px) rotate(-45deg);
 }
 .headerList ul{
     display: flex;
@@ -218,10 +254,129 @@ body{
     margin: 10px 0 10px 10px;
 }
 .announcementCards span{
-    rotate: -45deg;
+    rotate: 45deg;
     position: relative;
     top: -10px;
     right:30px
+}
+/* News feed */
+#newsFeed{
+    padding:40px 0;
+    background: var(--innovation);
+}
+.newsFeedContainer{
+    width:1100px;
+    margin:0 auto;
+}
+.newsFeedWrapper{
+    background: linear-gradient(135deg, var(--integrity), var(--innovation));
+    border-radius: 30px;
+    padding: 32px;
+    color: white;
+}
+.newsFeedTitle{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:16px;
+    margin-bottom:28px;
+}
+.newsFeedTitle h1{
+    font-size:3.6rem;
+    font-weight:700;
+}
+.newsFeedTitle a{
+    color:white;
+    font-size:1.5rem;
+    opacity:.95;
+}
+.eventsCardsGrid{
+    display:grid;
+    grid-template-columns: 1.7fr 1fr;
+    gap:24px;
+}
+.featuredEvent{
+    display:flex;
+    gap:24px;
+    background: rgba(60, 219, 192, 0.12);
+    border: 1px solid rgba(255,255,255,0.18);
+    border-radius: 28px;
+    padding: 28px;
+    min-height: 320px;
+    align-items: stretch;
+}
+.featuredEventMedia{
+    flex:1;
+    min-width:220px;
+    border-radius: 24px;
+    background: var(--impact)
+}
+.featuredEventDetails{
+    flex:1.4;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+}
+.featuredEventLabel{
+    text-transform:uppercase;
+    letter-spacing:0.24em;
+    font-size:1.2rem;
+    color: #b9eae3;
+    margin-bottom: 16px;
+}
+.featuredEventDetails h2{
+    font-size:3.2rem;
+    line-height:1.05;
+    margin-bottom:18px;
+    color:#ffffff;
+}
+.featuredEventDetails p{
+    font-size:1.6rem;
+    line-height:1.8;
+    color: rgba(255,255,255,0.9);
+}
+.featuredEventMeta{
+    display:flex;
+    flex-wrap:wrap;
+    gap:16px;
+    margin-top:24px;
+}
+.featuredEventMeta span{
+    background: rgba(255,255,255,0.08);
+    padding: 12px 18px;
+    border-radius: 16px;
+    font-size:1.4rem;
+    color:#f4f9ff;
+}
+.sideEvents{
+    display:flex;
+    flex-direction:column;
+    gap:16px;
+}
+.eventCard{
+    display:grid;
+    grid-template-columns: 80px 1fr;
+    gap:16px;
+    align-items:center;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.14);
+    border-radius: 22px;
+    padding: 18px;
+}
+.eventCardMarker{
+    width: 72px;
+    height: 72px;
+    border-radius: 18px;
+    background: var(--impact);
+}
+.eventCardInfo h3{
+    font-size:1.8rem;
+    margin-bottom:6px;
+    color:white;
+}
+.eventCardInfo span{
+    font-size:1.3rem;
+    color: rgba(255,255,255,0.82);
 }
 /* Calendar */
 #calendar{
@@ -259,27 +414,66 @@ body{
     font-size:14px;
 }
 
-.eventItem{
+.eventList{
     display:flex;
-    align-items:center;
-    margin-top:20px; 
-    padding-bottom:10px;
-    border-bottom:1px solid rgba(255,255,255,0.3);
+    flex-direction:column;
+    gap:16px;
+    margin-top:20px;
+    min-height: 180px;
 }
 
+.eventItem{
+    display:grid;
+    grid-template-columns:72px 1fr 1fr;
+    gap:18px;
+    align-items:flex-start;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.16);
+    border-radius: 22px;
+    padding: 18px;
+    min-height: 140px;
+}
 
 .eventDate{
-    font-size:22px;
-    margin-right:12px;
+    font-size:2.4rem;
+    font-weight:700;
+    color: white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
 }
 
-.eventInfo{ 
-    flex:1; 
+.eventInfo{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+.eventInfo h3{
+    font-size:1.8rem;
+    color:white;
+    margin:0;
+}
+
+.eventInfo p{
+    font-size:1.4rem;
+    line-height:1.6;
+    color: rgba(255,255,255,0.85);
+    margin:0;
 }
 
 .eventTime{
-    font-size:11px;
-    opacity:0.8;
+    display:flex;
+    flex-direction:column;
+    gap:6px;
+    font-size:1.3rem;
+    color: rgba(255,255,255,0.78);
+}
+
+.noEvents{
+    color: rgba(255,255,255,0.8);
+    font-size:1.5rem;
+    padding: 24px 0;
 }
 
 /* Calendar header */
@@ -449,12 +643,310 @@ body{
     color:white;
 }
 
+@media screen and (max-width:1100px){
+    .headerWrapper{
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center;
+        gap: 20px;
+        padding: 24px;
+    }
+    .headerList ul{
+        flex-direction: column;
+        gap: 1rem;
+    }
+    .nexiWrapper{
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+    .nexiDescription{
+        margin: 40px 24px;
+    }
+    .nexiImages{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 16px;
+    }
+    .nexiImages img{
+        position: static;
+        top: auto;
+        left: auto;
+        width: 100%;
+        max-width: 320px;
+        height: auto;
+        margin: 0;
+    }
+    .announcementContainer,
+    .newsFeedContainer,
+    .calendarContainer{
+        width: min(1100px, 100%);
+        padding: 24px;
+    }
+    .cardsWrapper{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px;
+    }
+    .announcementCards{
+        width: min(240px, 100%);
+    }
+    .announcementCards img{
+        width: 100%;
+        height: auto;
+    }
+    .eventsCardsGrid{
+        grid-template-columns: 1fr;
+    }
+    .featuredEvent{
+        flex-direction: column;
+    }
+    .featuredEventMedia{
+        min-width: auto;
+        height: 220px;
+    }
+    .featuredEventMeta{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .sideEvents{
+        width: 100%;
+    }
+    .eventCard{
+        grid-template-columns: 1fr;
+    }
+    .mainCalendar{
+        grid-template-columns: 1fr;
+    }
+    .calendarDate{
+        width: 100%;
+    }
+    .calendarEventSelector{
+        margin-bottom: 16px;
+    }
+    .calendarMonthNav{
+        display: flex;
+        gap: 12px;
+    }
+    .calendarMonthNav button:last-child{
+        padding-right: 0;
+    }
+    #calendarDays{
+        grid-template-columns: repeat(7, minmax(32px, 1fr));
+    }
+    .day{
+        font-size: 14px;
+    }
+    .eventItem{
+        grid-template-columns: auto 1fr;
+        gap: 14px;
+    }
+    .eventDate{
+        font-size: 2rem;
+    }
+    .eventInfo h3{
+        font-size: 1.6rem;
+    }
+    .eventInfo p,
+    .eventTime{
+        font-size: 1.3rem;
+    }
+    .footerContent{
+        flex-direction: column;
+        gap: 2rem;
+        align-items: center;
+    }
+    .yourContact input,
+    .yourMessage input:first-child,
+    .yourMessage textarea{
+        width: 100%;
+        max-width: 100%;
+    }
+}
+
+@media screen and (max-width:768px){
+    body{
+        font-size: 1.5rem;
+    }
+    .nexiDescription{
+        margin: 30px 20px;
+    }
+    .nexiDescription ul li{
+        margin: 16px 0;
+    }
+    .nexiDescription ul li h1{
+        font-size: 3.2rem;
+    }
+    .nexiDescription ul li h2{
+        font-size: 2.4rem;
+    }
+    .nexiImages{
+        display: none;
+    }
+    .headerWrapper{
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        padding: 16px 20px;
+    }
+    .headerLogo{
+        display: flex;
+        align-items: center;
+    }
+    .headerMenu{
+        position: relative;
+        margin-left: auto;
+    }
+    .menuToggle{
+        display: block;
+    }
+    .headerList{
+        position: fixed;
+        top: 0;
+        left: -100%;
+        height: 100vh;
+        width: 33vw;
+        min-width: 190px;
+        max-width: 260px;
+        background: rgba(30, 34, 170, 0.98);
+        border-radius: 0 20px 20px 0;
+        padding: 80px 20px 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        z-index: 100;
+        box-shadow: 8px 0 42px rgba(0, 0, 0, 0.2);
+        transition: left 0.3s ease;
+    }
+    .headerWrapper.menu-open .headerList{
+        left: 0;
+    }
+    .headerList ul{
+        flex-direction: column;
+        gap: 18px;
+    }
+    .headerList ul li a{
+        display: block;
+        padding: 14px 0;
+        border-bottom: 1px solid rgba(255,255,255,0.12);
+    }
+    .newsFeedWrapper{
+        padding: 24px;
+    }
+    .newsFeedTitle h1{
+        font-size: 3rem;
+    }
+    .featuredEventDetails h2{
+        font-size: 2.6rem;
+    }
+    .calendarContainer{
+        padding: 20px;
+    }
+    .calendarMonthNav button{
+        font-size: 18px;
+    }
+    .weekDays{
+        font-size: 12px;
+    }
+    .eventDate{
+        font-size: 1.8rem;
+    }
+}
+
 @media screen and (max-width:500px){
+    .headerWrapper{
+        padding: 16px;
+        justify-content: space-between;
+    }
+    .headerList{
+        width: 40vw;
+        min-width: 180px;
+    }
+    .headerList ul{
+        gap: 0.75rem;
+    }
+    .nexiDescription{
+        margin: 24px 16px;
+    }
+    .nexiDescription ul li{
+        margin: 12px 0;
+    }
+    .nexiDescription ul li h1{
+        font-size: 2.4rem;
+        line-height: 1.2;
+    }
+    .nexiDescription ul li h2{
+        font-size: 1.8rem;
+    }
+    .nexiDescription ul li p{
+        font-size: 1.4rem;
+        line-height: 1.6;
+    }
+    .nexiDescription ul li a{
+        padding: 12px 20px;
+        font-size: 1.4rem;
+    }
+    .newsFeedWrapper{
+        border-radius: 22px;
+        padding: 20px;
+    }
+    .newsFeedTitle{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+    .newsFeedTitle h1{
+        font-size: 2.6rem;
+    }
+    .featuredEventMedia{
+        height: 180px;
+    }
+    .calendarContainer{
+        padding: 16px;
+    }
+    .calendarMonthNav{
+        justify-content: space-between;
+    }
+    .weekDays{
+        grid-template-columns: repeat(7, minmax(0, 1fr));
+        font-size: 11px;
+    }
+    #calendarDays{
+        grid-template-columns: repeat(7, minmax(24px, 1fr));
+        grid-template-rows: repeat(6, 36px);
+        gap: 6px;
+    }
+    .currentMonthYear{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+    .mainCalendar{
+        display: flex;
+        flex-direction: column-reverse;
+        gap: 0;
+    }
+    .calendarDate,
+    .calendarEvents{
+        width: 100%;
+    }
+    .eventItem{
+        grid-template-columns: 1fr;
+    }
+    .eventTime{
+        font-size: 1.2rem;
+    }
+    .eventList{
+        min-height: 220px;
+    }
+    .noEvents{
+        min-height: 120px;
+        display: flex;
+        align-items: center;
+    }
     .footerContent{
         display: grid;
         grid-template-columns: 1fr;
         align-items: center;
         justify-content: center;
     }
-
 }

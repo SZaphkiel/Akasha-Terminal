@@ -20,7 +20,12 @@
             </a>
           </div>
           <div class="headerMenu">
-            <nav class="headerList">
+            <button id="menuToggle" class="menuToggle" type="button" aria-label="Toggle menu">
+              <span></span>
+              <span></span>
+              <span></span>
+            </button>
+            <nav class="headerList" id="headerList">
               <ul>
                 <li><a href="#">Home</a></li>
                 <li><a href="./indexes/about.html">About</a></li>
@@ -53,18 +58,33 @@
     </div>
     <div id="scrollingText">
       <div class="scollingTextContainer">
-        <div class="scrollingTextWrapper"></div>
+        <div class="scrollingTextWrapper">
+          <div id="announcementGif">
+            <img src="Assets/imgs/nexiAnnouncements.gif" alt="">
+          </div>
+        </div>
       </div>
     </div>
     <div id="announcements">
         <div class="announcementContainer">
-          
-          <div id="announcementGif">
-            <img src="Assets/imgs/nexiAnnouncements.gif" alt="">
-          </div>
             <div class="AnnouncementWrapper">
-              <div class="announcementCards">
-
+              <div class="cardsWrapper">
+                  <div class="announcementCards">
+                    <img src="" alt="">
+                    <span>&#8596;</span>
+                  </div>
+                  <div class="announcementCards">
+                    <img src="" alt="">
+                    <span>&#8596;</span>
+                  </div>
+                  <div class="announcementCards">
+                    <img src="" alt="">
+                    <span>&#8596;</span>
+                  </div>
+                  <div class="announcementCards">
+                    <img src="" alt="">
+                    <span>&#8596;</span>
+                  </div>
               </div>
               <div class="dynamicLateralScroll">
                 <span id="pageReact"></span>
@@ -77,7 +97,56 @@
     <div id="newsFeed">
       <div class="newsFeedContainer">
         <div class="newsFeedWrapper">
-          <div class="newsFeedTitle"></div>
+          <div class="newsFeedTitle">
+            <h1>Events</h1>
+            <a href="">View more ></a>
+          </div>
+          <div class="eventsCardsGrid">
+            <div class="featuredEvent">
+              <div class="featuredEventMedia"></div>
+              <div class="featuredEventDetails">
+                <div>
+                  <p class="featuredEventLabel">Featured Event</p>
+                  <h2>Annual Networking Summit</h2>
+                  <p>Connect with executives, innovators, and partners at the premier industry event of the year.</p>
+                </div>
+                <div class="featuredEventMeta">
+                  <span class="featuredEventDate">October 8, 2036</span>
+                  <span class="featuredEventTime">9:00 AM — 10:00 AM</span>
+                </div>
+              </div>
+            </div>
+            <div class="sideEvents">
+              <div class="eventCard">
+                <div class="eventCardMarker"></div>
+                <div class="eventCardInfo">
+                  <h3>Board Meeting</h3>
+                  <span>October 8 • 9:00 AM</span>
+                </div>
+              </div>
+              <div class="eventCard">
+                <div class="eventCardMarker"></div>
+                <div class="eventCardInfo">
+                  <h3>Strategy Workshop</h3>
+                  <span>October 10 • 11:00 AM</span>
+                </div>
+              </div>
+              <div class="eventCard">
+                <div class="eventCardMarker"></div>
+                <div class="eventCardInfo">
+                  <h3>Investor Briefing</h3>
+                  <span>October 12 • 2:00 PM</span>
+                </div>
+              </div>
+              <div class="eventCard">
+                <div class="eventCardMarker"></div>
+                <div class="eventCardInfo">
+                  <h3>Launch Preview</h3>
+                  <span>October 14 • 4:00 PM</span>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </div>
@@ -96,6 +165,7 @@
                             <option value="">Day</option>
                         </select>
                         </div>
+                        <div id="eventList" class="eventList"></div>
                     </div>
                     <div class="calendarDate">
                         <div class="currentMonthYear">
