@@ -98,6 +98,7 @@ document.getElementById("nextMonth").onclick = ()=>{
     currentDate.setMonth(currentDate.getMonth()+1)
     renderCalendar()
 }
+
 const menuToggle = document.getElementById("menuToggle")
 const headerWrapper = document.querySelector(".headerWrapper")
 const headerLinks = document.querySelectorAll(".headerList a")
@@ -113,3 +114,102 @@ headerLinks.forEach(link => {
         headerWrapper.classList.remove("menu-open")
     })
 })
+// Gallery
+const gallerySlides = document.querySelectorAll(".gallerySlide")
+const galleryDotsContainer = document.getElementById("galleryDots")
+const galleryToggle = document.querySelector(".galleryToggle")
+const galleryProgressFill = document.getElementById("galleryProgressFill")
+let currentGalleryIndex = 0
+let galleryInterval = null
+let galleryIsPlaying = true
+let galleryStartTime = Date.now()
+let progressInterval = null
+
+function createGalleryDots() {
+    if (!galleryDotsContainer) return
+    galleryDotsContainer.innerHTML = gallerySlides
+        .map((_, index) => `<button type="button" class="galleryDot${index === 0 ? ' active' : ''}" data-index="${index}" aria-label="Show slide ${index + 1}"></button>`)
+        .join("")
+    galleryDotsContainer.querySelectorAll(".galleryDot").forEach(dot => {
+        dot.addEventListener("click", () => {
+            const index = Number(dot.dataset.index)
+            currentGalleryIndex = index
+            updateGalleryState(index)
+            if (galleryIsPlaying) {
+                resetGalleryInterval()
+            }
+        })
+    })
+}
+
+function updateGalleryState(index) {
+    gallerySlides.forEach((slide, slideIndex) => {
+        slide.classList.toggle("gallerySlide--active", slideIndex === index)
+    })
+    const dots = galleryDotsContainer?.querySelectorAll(".galleryDot") ?? []
+    dots.forEach((dot, dotIndex) => {
+        dot.classList.toggle("active", dotIndex === index)
+    })
+    galleryStartTime = Date.now()
+}
+
+function updateProgressRing() {
+    if (!galleryProgressFill) return
+    const elapsed = Date.now() - galleryStartTime
+    const progress = (elapsed % 4500) / 4500
+    const circumference = 144.51
+    const offset = circumference * (1 - progress)
+    galleryProgressFill.style.strokeDashoffset = offset
+}
+
+function startGalleryAutoScroll() {
+    stopGalleryAutoScroll()
+    galleryIsPlaying = true
+    galleryToggle?.classList.remove("paused")
+    
+    galleryInterval = setInterval(() => {
+        currentGalleryIndex = (currentGalleryIndex + 1) % gallerySlides.length
+        updateGalleryState(currentGalleryIndex)
+    }, 4500)
+    
+    progressInterval = setInterval(() => {
+        updateProgressRing()
+    }, 30)
+}
+
+function stopGalleryAutoScroll() {
+    if (galleryInterval) {
+        clearInterval(galleryInterval)
+        galleryInterval = null
+    }
+    if (progressInterval) {
+        clearInterval(progressInterval)
+        progressInterval = null
+    }
+    galleryIsPlaying = false
+    galleryToggle?.classList.add("paused")
+    if (galleryProgressFill) galleryProgressFill.style.strokeDashoffset = "144.51"
+}
+
+function resetGalleryInterval() {
+    if (galleryIsPlaying) {
+        startGalleryAutoScroll()
+    }
+}
+
+if (gallerySlides.length) {
+    createGalleryDots()
+    updateGalleryState(currentGalleryIndex)
+    startGalleryAutoScroll()
+}
+
+if (galleryToggle) {
+    galleryToggle.addEventListener("click", () => {
+        if (galleryIsPlaying) {
+            stopGalleryAutoScroll()
+        } else {
+            startGalleryAutoScroll()
+        }
+    })
+}
+

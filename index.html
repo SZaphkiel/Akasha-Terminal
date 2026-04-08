@@ -16,7 +16,7 @@
         <div class="headerWrapper">
           <div class="headerLogo">
             <a href="">
-              <img src="" alt="" />
+              <img src="./Assets/imgs/Logo.png" alt="" />
             </a>
           </div>
           <div class="headerMenu">
@@ -191,6 +191,53 @@
                 </div>
             </div>
         </div>
+    </div>
+    <div id="gallery">
+      <div class="GalleryContainer">
+        <div class="GalleryWrapper">
+          <div class="galleryHead">
+            <div class="galleryTitle">
+              <p>Gallery</p>
+              <h2>Featured moments from our programs</h2>
+            </div>
+            <a class="galleryLink" href="./gallery.html">Open full gallery</a>
+          </div>
+          <div class="galleryShowcase">
+            <div class="gallerySlideArea">
+              <div class="gallerySlides" id="gallerySlides">
+                <a class="gallerySlide gallerySlide--active" href="./gallery.html" style="background-image: linear-gradient(180deg, rgba(30,34,170,0.22), rgba(0,0,0,0.32)), url('https://dummyimage.com/900x520/1e22aa/ffffff&text=Summit');">
+                  <div class="gallerySlideInfo">
+                    <h3>Discover top moments and connections</h3>
+                  </div>
+                </a>
+                <a class="gallerySlide" href="./gallery.html" style="background-image: linear-gradient(180deg, rgba(56,219,192,0.22), rgba(0,0,0,0.32)), url('https://dummyimage.com/900x520/3cdbc0/ffffff&text=Workshop');">
+                  <div class="gallerySlideInfo">
+                    <h3>See the conversations that shaped the year</h3>
+                  </div>
+                </a>
+                <a class="gallerySlide" href="./gallery.html" style="background-image: linear-gradient(180deg, rgba(104,91,199,0.22), rgba(0,0,0,0.32)), url('https://dummyimage.com/900x520/685bc7/ffffff&text=Networking');">
+                  <div class="gallerySlideInfo">
+                    <h3>Browse the gallery for every highlight</h3>
+                  </div>
+                </a>
+              </div>
+              <div class="galleryFooter">
+                <div class="galleryDots" id="galleryDots"></div>
+              </div>
+            </div>
+            <button class="galleryToggle" type="button" aria-label="Pause slideshow">
+              <svg class="galleryProgressRing" width="54" height="54" viewBox="0 0 54 54">
+                <circle cx="27" cy="27" r="23" class="galleryProgressBackground"></circle>
+                <circle cx="27" cy="27" r="23" class="galleryProgressFill" id="galleryProgressFill"></circle>
+              </svg>
+              <svg class="galleryToggleIcon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <rect x="4" y="4" width="4" height="16" rx="1"></rect>
+                <rect x="16" y="4" width="4" height="16" rx="1"></rect>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
     </div>
     <footer id="footer">
       <div class="footerCotainer">
