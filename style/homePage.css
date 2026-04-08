@@ -113,7 +113,6 @@ img {
   height: auto;
   display: block;
   object-fit: cover;
-  background: url(https://dummyimage.com/100/fff/0011ff.png&text=Image+Not+Found) no-repeat center center;
 }
 body{
     font-family: 'Roboto';

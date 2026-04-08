@@ -5,12 +5,12 @@ const eventList = document.getElementById("eventList")
 let currentDate = new Date()
 
 const events = {
-    "2026-4-25": [
+    "2026-4-9": [
         {
-            title: "Holiday: Network Unity Day",
+            title: "Valor Day",
             subtitle: "All day",
-            details: "A special holiday celebrating members, connection, and innovation across the network.",
-            location: "Worldwide"
+            details: "a national observance in the Philippines that commemorates the fall of Bataan and the Battle of Corregidor against Japanese troops during World War II.",
+            location: "Local"
         }
     ],
     "2026-5-01": [
