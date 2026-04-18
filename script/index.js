@@ -5,7 +5,7 @@ const eventList = document.getElementById("eventList")
 let currentDate = new Date()
 
 const events = {
-    "2026-4-9": [
+    "2026-04-09": [
         {
             title: "Valor Day",
             subtitle: "All day",
@@ -13,7 +13,7 @@ const events = {
             location: "Local"
         }
     ],
-    "2026-5-01": [
+    "2026-05-01": [
         {
             title: "Holiday: Innovation Day",
             subtitle: "All day",
@@ -24,8 +24,8 @@ const events = {
 }
 
 function renderCalendar(){
-    const year = currentDate.getFullYear()
-    const month = currentDate.getMonth()
+    const year = currentDate.getFullYear();
+    const month = currentDate.getMonth();
 
     const firstDay = new Date(year, month, 1).getDay()
     const lastDate = new Date(year, month + 1, 0).getDate()
@@ -114,8 +114,9 @@ headerLinks.forEach(link => {
         headerWrapper.classList.remove("menu-open")
     })
 })
-// Gallery
-const gallerySlides = document.querySelectorAll(".gallerySlide")
+
+// Gallery Section
+const gallerySlides = Array.from(document.querySelectorAll(".gallerySlide"));
 const galleryDotsContainer = document.getElementById("galleryDots")
 const galleryToggle = document.querySelector(".galleryToggle")
 const galleryProgressFill = document.getElementById("galleryProgressFill")
@@ -213,3 +214,22 @@ if (galleryToggle) {
     })
 }
 
+// Contact Form
+const contactForm = document.querySelector("form");
+const fullname = document.getElementById("fullname");
+const email = document.getElementById("email");
+const subject = document.getElementById("subject");
+const message = document.getElementById("message");
+
+contactForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+
+    const formData = {
+        fullname: fullname.value,
+        email: email.value,
+        subject: subject.value,
+        message: message.value
+    };
+    
+    console.log(formData);
+});

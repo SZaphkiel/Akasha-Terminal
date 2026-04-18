@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="./style/homePage.css" />
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css?family=Roboto"
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@100..900&display=swap"
     />
   </head>
   <body> 
@@ -15,8 +15,8 @@
       <div class="headerContainer">
         <div class="headerWrapper">
           <div class="headerLogo">
-            <a href="">
-              <img src="./Assets/imgs/Logo.png" alt="" />
+            <a href="#">
+              <img src="./Assets/imgs/Logo.png" alt="NEXI Logo" />
             </a>
           </div>
           <div class="headerMenu">
@@ -60,14 +60,14 @@
       <div class="scollingTextContainer">
         <div class="scrollingTextWrapper">
           <div id="announcementGif">
-            <img src="Assets/imgs/nexiAnnouncements.gif" alt="">
+            <img src="Assets/imgs/nexiAnnouncements.gif" alt="Announcements Banner">
           </div>
         </div>
       </div>
     </div>
     <div id="announcements">
         <div class="announcementContainer">
-            <div class="AnnouncementWrapper">
+            <div class="announcementWrapper">
               <div class="cardsWrapper">
                   <div class="announcementCards">
                     <img src="" alt="">
@@ -87,9 +87,9 @@
                   </div>
               </div>
               <div class="dynamicLateralScroll">
-                <span id="pageReact"></span>
-                <span id="pageReact"></span>
-                <span id="pageReact"></span>
+                <span class="pageReact"></span>
+                <span class="pageReact"></span>
+                <span class="pageReact"></span>
               </div>
             </div>
         </div>
@@ -247,33 +247,35 @@
           </div>
           <div class="footerContent">
             <div class="footerInputs">
-              <form action="">
+              <form action="" method="post">
                 <fieldset>
                   <div class="yourContact">
                     <input
                       type="text"
-                      name=""
-                      id=""
+                      name="fullname"
+                      id="fullname"
                       placeholder="Juan Dela Cruz"
+                      required
                     />
                     <input
                       type="email"
-                      name=""
-                      id=""
+                      name="email"
+                      id="email"
                       placeholder="juan@example.com"
                     />
                   </div>
                   <div class="yourMessage">
                     <input
                       type="text"
-                      name=""
-                      id="Subject"
+                      name="subject"
+                      id="subject"
                       placeholder="Subject"
+                      required
                     />
-                    <textarea name="" id="" rows="10" cols="50"></textarea>
+                    <textarea name="message" id="message" rows="10" cols="50" required></textarea>
                   </div>
                   <div class="submitButton">
-                    <input type="submit" name="" id="submitBtn" />
+                    <input type="submit" name="submitBtn" id="submitBtn" />
                   </div>
                 </fieldset>
               </form>
@@ -285,7 +287,7 @@
                 </li>
                 <li><i class="fa-solid fa-phone"></i>0909 999 9999</li>
                 <li>
-                  <a href=""
+                  <a href="mailto:nexinetwork@outlook.com"
                     ><i class="fa-regular fa-envelope"></i
                     >nexinetwork@outlook.com</a
                   >
