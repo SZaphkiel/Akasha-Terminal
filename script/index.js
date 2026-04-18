@@ -5,7 +5,7 @@ const eventList = document.getElementById("eventList")
 let currentDate = new Date()
 
 const events = {
-    "2026-04-09": [
+    "2026-4-9": [
         {
             title: "Valor Day",
             subtitle: "All day",
@@ -13,7 +13,7 @@ const events = {
             location: "Local"
         }
     ],
-    "2026-05-01": [
+    "2026-5-1": [
         {
             title: "Holiday: Innovation Day",
             subtitle: "All day",
