@@ -1,0 +1,403 @@
+/* -------------RESETS------------- */
+* {
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+
+*:before,
+*:after {
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+font,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td {
+    border: 0;
+    font-family: inherit;
+    font-size: 100%;
+    font-style: inherit;
+    font-weight: inherit;
+    margin: 0;
+    outline: 0;
+    padding: 0;
+    vertical-align: baseline;
+    scroll-behavior: smooth;
+    list-style: none;
+}
+
+html {
+    font-size: 62.5%;
+    height: 100%;
+}
+
+body {
+    margin: 0;
+    color: #2b2b2b;
+    font-family: "Roboto", sans-serif;
+    font-size: 1.6rem;
+    overflow-x: hidden;
+    line-height: 1.4;
+}
+
+table {
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
+    display: block;
+}
+
+:root {
+    --integrity: #685bc7;
+    --innovation: #1e22aa;
+    --impact: #3cdbc0;
+}
+
+#header {
+    background-color: var(--innovation);
+}
+
+.headerWrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    padding: 0 24px;
+}
+
+.headerMenu {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-left: auto;
+}
+
+.menuToggle {
+    display: none;
+    border: none;
+    background: none;
+    cursor: pointer;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    position: relative;
+}
+
+.menuToggle span {
+    display: block;
+    width: 100%;
+    height: 3px;
+    border-radius: 999px;
+    background: white;
+    margin: 6px 0;
+    transition:
+        transform 0.3s ease,
+        opacity 0.3s ease;
+}
+
+.headerWrapper.menu-open .menuToggle span:nth-child(1) {
+    transform: translateY(9px) rotate(45deg);
+}
+
+.headerWrapper.menu-open .menuToggle span:nth-child(2) {
+    opacity: 0;
+}
+
+.headerWrapper.menu-open .menuToggle span:nth-child(3) {
+    transform: translateY(-9px) rotate(-45deg);
+}
+
+.headerList ul {
+    display: flex;
+    flex-direction: row;
+    gap: 1.2rem;
+}
+
+.about {
+    height: 300px;
+    margin-top: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    background: radial-gradient(circle at 40% 45%, rgba(60, 219, 192, 0.75), transparent 45%),
+        radial-gradient(circle at 75% 50%, rgba(80, 120, 255, 0.25), transparent 55%),
+        linear-gradient(160deg, #2e3192 0%, #1b2bbf 45%, #2e3192 100%);
+}
+
+.about h1 {
+    font-size: 68px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.about h5 {
+    font-size: 23px;
+    margin-bottom: 10px;
+    opacity: 0.95;
+}
+
+#Integrity {
+    color: var(--integrity);
+    font-size: 18px;
+    font-weight: 500;
+    letter-spacing: 0.2rem;
+}
+
+#Innovation {
+    color: var(--innovation);
+    font-size: 18px;
+    font-weight: 500;
+    letter-spacing: 0.2rem;
+}
+
+#Impact {
+    color: var(--impact);
+    font-size: 18px;
+    font-weight: 500;
+    letter-spacing: 0.2rem;
+}
+
+#bulletOne,
+#bulletTwo {
+    color: var(--innovation);
+    font-weight: 900;
+    font-size: 18px;
+    letter-spacing: 0.2rem;
+}
+
+/* -------------GALLERY------------- */
+
+section {
+    margin-top: 30px;
+}
+
+table {
+    margin: 20px auto;
+    background-color: #1e22aa;
+    border: 2px solid white;
+    width: 80%;
+    color: white;
+}
+
+td {
+    border: 2px solid white;
+    background-color: #1e22aa;
+    text-align: center;
+    vertical-align: middle;
+    padding: 10px;
+    color: white;
+}
+
+/* Images ng Event */
+table img {
+    margin: 0 auto;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+table img:hover {
+    transform: scale(1.05);
+}
+
+#mainImage {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+}
+
+/* Thumbnail ng Event */
+#thumbnailContainer table {
+    width: 100%;
+}
+
+#thumbnailContainer img {
+    width: 100%;
+    max-width: 70px;
+    height: auto;
+}
+
+/* Text at Desc. ng Event */
+#eventTitle {
+    font-size: 2rem;
+    font-weight: 700;
+    padding: 10px;
+    color: white;
+}
+
+#eventDesc {
+    padding: 15px;
+    font-size: 1.4rem;
+    color: white;
+}
+
+h2 {
+    font-size: 40px;
+    font-weight: 300;
+    margin-bottom: 10px;
+}
+
+h3 {
+    font-size: 40px;
+    font-weight: 300;
+    margin-bottom: 10px;
+}
+
+a {
+    color: antiquewhite;
+}
+
+@media screen and (max-width: 1100px) {
+    .headerWrapper {
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center;
+        gap: 20px;
+        padding: 24px;
+    }
+
+    .headerList ul {
+        flex-direction: column;
+        gap: 1rem;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .headerWrapper {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        padding: 16px 20px;
+    }
+
+    .headerLogo {
+        display: flex;
+        align-items: center;
+    }
+
+    .headerMenu {
+        position: relative;
+        margin-left: auto;
+    }
+
+    .menuToggle {
+        display: block;
+    }
+
+    .headerList {
+        position: fixed;
+        top: 0;
+        left: -100%;
+        height: 100vh;
+        width: 33vw;
+        min-width: 190px;
+        max-width: 260px;
+        background: rgba(30, 34, 170, 0.98);
+        border-radius: 0 20px 20px 0;
+        padding: 80px 20px 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        z-index: 100;
+        box-shadow: 8px 0 42px rgba(0, 0, 0, 0.2);
+        transition: left 0.3s ease;
+    }
+
+    .headerWrapper.menu-open .headerList {
+        left: 0;
+    }
+
+    .headerList ul {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .headerList ul li a {
+        display: block;
+        padding: 14px 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+}
+
+@media screen and (max-width: 500px) {
+    .headerWrapper {
+        padding: 16px;
+        justify-content: space-between;
+    }
+
+    .headerList {
+        width: 40vw;
+        min-width: 180px;
+    }
+
+    .headerList ul {
+        gap: 0.75rem;
+    }
+}

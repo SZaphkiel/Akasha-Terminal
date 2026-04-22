@@ -2,7 +2,7 @@ const menuToggle = document.getElementById("menuToggle")
 const headerWrapper = document.querySelector(".headerWrapper")
 const headerLinks = document.querySelectorAll(".headerList a")
 
-if(menuToggle && headerWrapper){
+if (menuToggle && headerWrapper) {
     menuToggle.addEventListener("click", () => {
         headerWrapper.classList.toggle("menu-open")
     })

@@ -1,0 +1,33 @@
+{
+  "name": "akasha-terminal",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/SZaphkiel/Akasha-Terminal#readme",
+  "bugs": {
+    "url": "https://github.com/SZaphkiel/Akasha-Terminal/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SZaphkiel/Akasha-Terminal.git"
+  },
+  "license": "ISC",
+  "author": "Akasha",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.4.1",
+    "nodemailer": "^8.0.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

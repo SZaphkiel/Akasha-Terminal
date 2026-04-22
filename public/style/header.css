@@ -86,7 +86,7 @@ html {
 }
 body {
   color: #2b2b2b;
-  font-family: "Poppins", sans-serif;
+  font-family: "Roboto", sans-serif;
   font-size: 1.6rem;
   overflow-x: hidden;
   line-height: 1.4;
@@ -113,9 +113,6 @@ img {
   height: auto;
   display: block;
   object-fit: cover;
-}
-body{
-    font-family: 'Roboto';
 }
 :root{
 

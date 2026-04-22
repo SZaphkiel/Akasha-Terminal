@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
     <link rel="stylesheet" href="./style/homePage.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Roboto:wght@100..900&display=swap"
@@ -16,7 +18,7 @@
         <div class="headerWrapper">
           <div class="headerLogo">
             <a href="#">
-              <img src="./Assets/imgs/Logo.png" alt="NEXI Logo" />
+              <img src="./Assets/images/Logo.png" alt="NEXI Logo" loading="lazy" />
             </a>
           </div>
           <div class="headerMenu">
@@ -60,7 +62,7 @@
       <div class="scollingTextContainer">
         <div class="scrollingTextWrapper">
           <div id="announcementGif">
-            <img src="Assets/imgs/nexiAnnouncements.gif" alt="Announcements Banner">
+            <img src="./Assets/images/nexiAnnouncements.gif" alt="Announcements Banner" loading="lazy">
           </div>
         </div>
       </div>
@@ -247,35 +249,18 @@
           </div>
           <div class="footerContent">
             <div class="footerInputs">
-              <form action="" method="post">
+              <form action="#" method="post">
                 <fieldset>
                   <div class="yourContact">
-                    <input
-                      type="text"
-                      name="fullname"
-                      id="fullname"
-                      placeholder="Juan Dela Cruz"
-                      required
-                    />
-                    <input
-                      type="email"
-                      name="email"
-                      id="email"
-                      placeholder="juan@example.com"
-                    />
+                    <input type="text" name="fullname" id="fullname" autocomplete="name" placeholder="Juan Dela Cruz" required />
+                    <input type="email" name="email" id="email" autocomplete="email" placeholder="juan@example.com" required />
                   </div>
                   <div class="yourMessage">
-                    <input
-                      type="text"
-                      name="subject"
-                      id="subject"
-                      placeholder="Subject"
-                      required
-                    />
-                    <textarea name="message" id="message" rows="10" cols="50" required></textarea>
+                    <input type="text" name="subject" id="subject" autocomplete="off" placeholder="Subject" required />
+                    <textarea name="message" id="message" autocomplete="off" rows="10" cols="50" required></textarea>
                   </div>
                   <div class="submitButton">
-                    <input type="submit" name="submitBtn" id="submitBtn" />
+                    <input type="submit" id="submitBtn" value="Submit">
                   </div>
                 </fieldset>
               </form>
@@ -287,16 +272,14 @@
                 </li>
                 <li><i class="fa-solid fa-phone"></i>0909 999 9999</li>
                 <li>
-                  <a href="mailto:nexinetwork@outlook.com"
-                    ><i class="fa-regular fa-envelope"></i
-                    >nexinetwork@outlook.com</a
-                  >
+                  <a href="mailto:nexinetwork@outlook.com">
+                    <i class="fa-regular fa-envelope"></i>nexinetwork@outlook.com
+                  </a>
                 </li>
                 <li>
-                  <a href="https://maps.app.goo.gl/SzcF7a7cjjSJKN1Z6"
-                    ><i class="fa-solid fa-location-dot"></i>4000 Lopez Jaena
-                    St, San Pablo City, Laguna</a
-                  >
+                  <a href="https://maps.app.goo.gl/SzcF7a7cjjSJKN1Z6">
+                    <i class="fa-solid fa-location-dot"></i>4000 Lopez Jaena St, San Pablo City, Laguna
+                  </a>
                 </li>
               </ul>
             </div>

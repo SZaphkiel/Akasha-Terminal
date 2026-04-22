@@ -1,0 +1,358 @@
+/* -------------RESETS------------- */
+/*Resets are used for overwriting default html tag properties*/
+* {
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+*:before,
+*:after {
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+font,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td {
+    border: 0;
+    font-family: inherit;
+    font-size: 100%;
+    font-style: inherit;
+    font-weight: inherit;
+    margin: 0;
+    outline: 0;
+    padding: 0;
+    vertical-align: baseline;
+    scroll-behavior: smooth;
+    list-style: none;
+}
+html {
+    font-size: 62.5%;
+    height: 100%;
+}
+body {
+    color: #2b2b2b;
+    font-family: "Roboto", sans-serif;
+    font-size: 1.6rem;
+    overflow-x: hidden;
+    line-height: 1.4;
+}
+table {
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+article,
+aside,
+footer,
+header,
+nav,
+section,
+time {
+    display: block;
+}
+a {
+    text-decoration: none;
+}
+
+img {
+    width: 100px;
+    height: 100px;
+}
+:root {
+    --integrity: #685bc7;
+    --innovation: #1e22aa;
+    --impact: #3cdbc0;
+}
+
+#header {
+    background-color: var(--innovation);
+}
+
+.headerWrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.headerList ul {
+    display: flex;
+    flex-direction: row;
+    gap: 1.2rem;
+}
+.headerList ul li a {
+    color: white;
+}
+/* Facade page */
+.nexiWrapper {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+}
+.nexiDescription {
+    margin: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+}
+.nexiDescription ul li {
+    margin: 25px;
+}
+.nexiDescription ul li h1 {
+    font-weight: 800;
+    font-size: 4.5rem;
+}
+.nexiDescription ul li h2 {
+    font-weight: 500;
+    font-size: 3.5rem;
+}
+.nexiDescription ul li a {
+    text-align: center;
+    background-color: var(--innovation);
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+}
+/* About Section */
+.about {
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    background: radial-gradient(circle at 40% 45%, rgba(60, 219, 192, 0.75), transparent 45%),
+        radial-gradient(circle at 75% 50%, rgba(80, 120, 255, 0.25), transparent 55%),
+        linear-gradient(160deg, #2e3192 0%, #1b2bbf 45%, #2e3192 100%);
+}
+
+.about h1 {
+    font-size: 68px;
+    font-style: bold;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.about h5 {
+    font-size: 23px;
+    margin-bottom: 10px;
+    opacity: 0.95;
+}
+
+#Integrity {
+    color: var(--integrity);
+    font-size: 18px;
+    font-weight: 500;
+    letter-spacing: 0.2rem;
+}
+
+#Innovation {
+    color: var(--innovation);
+    font-size: 18px;
+    font-weight: 500;
+    letter-spacing: 0.2rem;
+}
+
+#Impact {
+    color: var(--impact);
+    font-size: 18px;
+    font-weight: 500;
+    letter-spacing: 0.2rem;
+}
+
+#bulletOne {
+    color: var(--innovation);
+    font-weight: 900;
+    font-size: 18px;
+    letter-spacing: 0.2rem;
+}
+
+#bulletTwo {
+    color: var(--innovation);
+    font-weight: 900;
+    font-size: 18px;
+    letter-spacing: 0.2rem;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 50px 20px;
+    background: white;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #6c63ff;
+    color: white;
+    padding: 30px;
+    border-radius: 10px;
+    width: 350px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.card h2 {
+    font-size: 25px;
+    font-style: bold;
+    margin-bottom: 8px;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+#teamSection {
+    background: linear-gradient(135deg, #4b0082, #6a0dad);
+    padding: 60px 20px;
+}
+
+.teamContainer {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.teamTitle {
+    font-size: 2.5rem;
+    font-weight: 800;
+    font-style: bold;
+    color: #fff;
+    margin-bottom: 40px;
+}
+
+.teamGrid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.teamCard {
+    width: 180px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+    border-radius: 16px;
+    overflow: hidden;
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.teamCard:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.imageWrapper {
+    position: relative;
+    width: 100%;
+    height: 180px;
+    overflow: hidden;
+}
+
+.imageWrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hoverOverlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.teamCard:hover .hoverOverlay {
+    opacity: 1;
+}
+
+.imageWrapper {
+    position: relative;
+    width: 100%;
+    height: 180px;
+    overflow: hidden;
+}
+
+.imageWrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.cardInfo {
+    padding: 10px;
+    text-align: left;
+    color: #fff;
+}
+
+.cardInfo h3 {
+    font-size: 1rem;
+    margin: 0;
+}
+
+.cardInfo p {
+    font-size: 0.8rem;
+    opacity: 0.8;
+}
