@@ -115,6 +115,68 @@ headerLinks.forEach(link => {
     })
 })
 
+const entryModal = document.getElementById("entryModal")
+const guestEntryButton = document.getElementById("guestEntryButton")
+const signInToggleButton = document.getElementById("signInToggleButton")
+const announcementCards = document.querySelectorAll("[data-visibility]")
+
+function showEntryModal() {
+    entryModal.hidden = false
+    entryModal.style.display = "grid"
+    document.body.classList.add("modal-open")
+}
+
+function hideEntryModal() {
+    entryModal.hidden = true
+    entryModal.style.display = "none"
+    document.body.classList.remove("modal-open")
+}
+
+function setUserRole(role, accountType = "regular") {
+    document.body.dataset.userRole = role
+    document.body.dataset.accountType = accountType
+
+    announcementCards.forEach(card => {
+        const visibility = card.dataset.visibility
+        if (role === "regular" && visibility === "it") {
+            card.hidden = true
+        } else {
+            card.hidden = false
+        }
+    })
+
+    try {
+        localStorage.setItem("userRole", role)
+        localStorage.setItem("accountType", accountType)
+    } catch (error) {
+        // ignore storage errors
+    }
+}
+
+function closeEntryModalAndApplyRole(role, accountType = "regular") {
+    setUserRole(role, accountType)
+    hideEntryModal()
+}
+
+guestEntryButton?.addEventListener("click", event => {
+    event.preventDefault()
+    closeEntryModalAndApplyRole("regular", "guest")
+})
+
+signInToggleButton.addEventListener("click", () => {
+    window.location.href = "./indexes/login.html"
+})
+
+const storedUserRole = localStorage.getItem("userRole")
+const storedAccountType = localStorage.getItem("accountType")
+
+if (storedUserRole) {
+    setUserRole(storedUserRole, storedAccountType || storedUserRole)
+    hideEntryModal()
+} else {
+    showEntryModal()
+}
+
 // Gallery Section
 const gallerySlides = Array.from(document.querySelectorAll(".gallerySlide"));
 const galleryDotsContainer = document.getElementById("galleryDots")

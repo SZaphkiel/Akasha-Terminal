@@ -176,6 +176,106 @@ body{
 .headerList ul li a{
     color: white;
 }
+#entryModal{
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: grid;
+    place-items: center;
+    background: rgba(13, 21, 90, 0.5);
+}
+.entryModalBackdrop{
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+}
+.entryModalPanel{
+    position: relative;
+    width: min(560px, calc(100% - 32px));
+    background: white;
+    border-radius: 32px;
+    padding: 32px;
+    box-shadow: 0 28px 80px rgba(17, 28, 121, 0.2);
+    z-index: 1;
+}
+.entryModalHeader{
+    margin-bottom: 24px;
+}
+.modalLabel{
+    display: inline-flex;
+    margin-bottom: 8px;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--innovation);
+}
+.entryModalHeader h2{
+    font-size: 2.6rem;
+    margin-bottom: 12px;
+    line-height: 1.05;
+}
+.modalDescription{
+    font-size: 1.5rem;
+    line-height: 1.7;
+    color: #4a4a4a;
+}
+.entryModalActions{
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-bottom: 24px;
+}
+.modalActionButton{
+    border: none;
+    background: var(--innovation);
+    color: white;
+    padding: 14px 22px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 1.4rem;
+    font-weight: 700;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.modalActionButton.secondary{
+    background: transparent;
+    color: var(--innovation);
+    border: 1px solid var(--innovation);
+}
+.modalActionButton:hover{
+    transform: translateY(-1px);
+    box-shadow: 0 18px 34px rgba(30, 34, 170, 0.14);
+}
+.signInForm{
+    display: grid;
+    gap: 16px;
+}
+.signInForm label{
+    font-size: 1.3rem;
+    color: #1d1d1d;
+}
+.signInForm input,
+.signInForm select{
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid rgba(30, 34, 170, 0.18);
+    border-radius: 16px;
+    font-size: 1.4rem;
+    outline: none;
+}
+.signInForm input:focus,
+.signInForm select:focus{
+    border-color: var(--innovation);
+    box-shadow: 0 0 0 4px rgba(30, 34, 170, 0.08);
+}
+.signInHint{
+    font-size: 1.3rem;
+    color: #5a5a5a;
+    margin-bottom: 8px;
+}
+body.modal-open{
+    overflow: hidden;
+}
 /* Facade page */
 .nexiWrapper{
     display: grid;
@@ -232,33 +332,97 @@ body{
     height: 170px;
 }
 /* Announcemnt Cards */
+.announcementContainer{
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+.announcementHeader{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 28px;
+    flex-wrap: wrap;
+}
+.sectionLabel{
+    color: var(--innovation);
+    font-weight: 700;
+    font-size: 1.3rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+.announcementHeader h2{
+    font-size: 2.5rem;
+    line-height: 1.1;
+    max-width: 720px;
+}
 .announcementWrapper{
     display: flex;
     flex-direction: column;
-    padding: 0 50px 0 250px;
+    gap: 22px;
 }
 .cardsWrapper{
-    display: flex;
-    flex-direction: row;
-    justify-content: space-around;
-    align-items: flex-start;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
 }
 .announcementCards{
-    border: 1px solid black;
-    border-radius: 10px;
+    background: white;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 16px 35px rgba(0, 0, 0, 0.06);
 }
 .announcementCards img{
-    max-width: 100%;
-    width: 180px;
-    height: 180px;
-    border-radius: 10px;
-    margin: 10px 0 10px 10px;
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
 }
-.announcementCards span{
-    rotate: 45deg;
-    position: relative;
-    top: -10px;
-    right:30px
+.announcementCardContent{
+    padding: 20px;
+}
+.announcementCardType{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 1rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    background: var(--innovation);
+    color: white;
+    margin-bottom: 12px;
+}
+.announcementCards h3{
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+.announcementCards p{
+    font-size: 1.4rem;
+    line-height: 1.7;
+    color: #4a4a4a;
+}
+body[data-user-role="regular"] .it-only{
+    display: none !important;
+}
+@media (max-width: 900px){
+    .cardsWrapper{
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+@media (max-width: 560px){
+    .announcementHeader h2{
+        font-size: 2rem;
+    }
+    .cardsWrapper{
+        grid-template-columns: 1fr;
+    }
+    .announcementHeader{
+        align-items: flex-start;
+    }
 }
 /* Scrolling Text Section */
 #scrollingText{
@@ -300,11 +464,12 @@ body{
     margin:0 auto;
 }
 #gallery{
-    padding: 60px 0;
+    padding: 40px 0;
     background: #f7f8fb;
 }
 .GalleryContainer{
-    width:1100px;
+    width: 720px;
+    max-width: 92%;
     margin:0 auto;
 }
 .galleryHead{
@@ -337,6 +502,7 @@ body{
     border-radius:999px;
     font-weight:600;
     transition: transform 0.25s ease, box-shadow 0.25s ease;
+    white-space: nowrap;
 }
 .galleryLink:hover{
     transform: translateY(-2px);
@@ -370,7 +536,7 @@ body{
     color:white;
     text-decoration:none;
     background-size:cover;
-    background-position:center;
+    background-position:center center;
 }
 .gallerySlide--active{
     opacity:1;
@@ -455,14 +621,11 @@ body{
 .galleryToggle.paused .galleryToggleIcon rect{
     d: path('M8 5v14l11-7z');
 }
-#gallery{
-    padding: 40px 0;
-    background: #f7f8fb;
-}
-.GalleryContainer{
-    width: 720px;
-    max-width: 92%;
-    margin:0 auto;
+@media (max-width: 1100px){
+    .GalleryContainer,
+    .newsFeedContainer{
+        width: 92%;
+    }
 }
 @media (max-width: 900px){
     .galleryHead{
@@ -475,10 +638,24 @@ body{
     .galleryToggle{
         align-self:flex-start;
     }
+    .gallerySlideInfo h3{
+        font-size:2rem;
+    }
 }
 @media (max-width: 720px){
+    .galleryHead,
+    .galleryShowcase{
+        gap:16px;
+    }
     .gallerySlideArea{
         order:1;
+        width:100%;
+    }
+    .gallerySlides{
+        min-height:300px;
+    }
+    .gallerySlide{
+        padding:20px;
     }
     .galleryToggle{
         width:48px;
@@ -489,45 +666,30 @@ body{
     .galleryHead{
         gap:12px;
     }
+    .galleryTitle p{
+        font-size:1rem;
+    }
     .galleryTitle h2{
-        font-size:2rem;
+        font-size:1.9rem;
+        line-height:1.2;
     }
-}
-@media (max-width: 1100px){
-    .GalleryContainer,
-    .newsFeedContainer{
-        width: 92%;
+    .galleryLink{
+        padding:10px 16px;
+        font-size:1.3rem;
     }
-}
-@media (max-width: 900px){
-    .galleryShowcase{
-        flex-direction:column;
-    }
-    .galleryHead{
-        flex-direction:column;
-        align-items:flex-start;
+    .gallerySlideInfo{
+        max-width: 100%;
+        width:100%;
+        padding: 14px 16px;
     }
     .gallerySlideInfo h3{
-        font-size:2.2rem;
+        font-size:1.7rem;
+    }
+    .galleryFooter{
+        margin-top:14px;
     }
 }
-@media (max-width: 720px){
-    .galleryHead,
-    .galleryShowcase{
-        gap:16px;
-    }
-    .gallerySlide{
-        min-height:320px;
-        padding:20px;
-    }
-    .galleryCard{
-        grid-template-columns:1fr;
-    }
-    .galleryCardImage{
-        width:100%;
-        height:180px;
-    }
-}
+
 
 .newsFeedWrapper{
     background: linear-gradient(135deg, var(--integrity), var(--innovation));

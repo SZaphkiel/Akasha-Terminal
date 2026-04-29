@@ -11,6 +11,20 @@
     />
   </head>
   <body> 
+    <div id="entryModal" class="entryModal" aria-modal="true" role="dialog" aria-labelledby="entryModalTitle">
+      <div class="entryModalBackdrop"></div>
+      <div class="entryModalPanel">
+        <div class="entryModalHeader">
+          <p class="modalLabel">Welcome</p>
+          <h2 id="entryModalTitle">Enter NEXI Network</h2>
+          <p class="modalDescription">Choose how to access the site. Continue as guest to unlock regular viewing, or sign in to go to the login page.</p>
+        </div>
+        <div class="entryModalActions">
+          <button type="button" id="guestEntryButton" class="modalActionButton">Enter as Guest</button>
+          <button type="button" id="signInToggleButton" class="modalActionButton secondary">Sign In</button>
+        </div>
+      </div>
+    </div>
     <header id="header">
       <div class="headerContainer">
         <div class="headerWrapper">
@@ -31,6 +45,7 @@
                 <li><a href="./indexes/about.html">About</a></li>
                 <li><a href="">Newsfeed</a></li>
                 <li><a href="">Contact</a></li>
+                <li><a href="./indexes/login.html"><i class="fa-regular fa-user"></i></a></li>
               </ul>
             </nav>
           </div>
@@ -43,8 +58,12 @@
                 <div class="nexiDescription">
                     <ul>
                         <li><h1>Next Evolution Executives and Innovator's Network</h1></li>
-                        <li><h2>- Nexi Network</h2></li>
-                        <li><p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Obcaecati porro ipsa excepturi animi, maxime doloremque est ipsum quos assumenda laudantium. Aspernatur amet, ab tenetur id sed illum officiis dolorem, ex non quaerat, ut nobis commodi ipsum et ipsam minus. Velit ratione tempora quaerat quia doloribus at. Sequi rem at fuga!</p></li>
+                        <li><h2>- NEXI Network</h2></li>
+                        <li><p>We, the members of the Next Evolution Executives and Innovators’ Network, bounded together at the
+center of common interests and principles, believing in the essence of integrity and excellence as
+potential industry leaders, promoting research and development for sustainable technological
+innovations, and establishing impacts to the Institution and the Organization, do hereby ordain and
+promulgate this constitution so that our vision and mission be realized to the full extent.</p></li>
                         <li><a href="">More <span>&#8599;</span></a></li>
                     </ul>
                 </div>
@@ -67,23 +86,45 @@
     </div>
     <div id="announcements">
         <div class="announcementContainer">
+            <div class="announcementHeader">
+                <div>
+                    <p class="sectionLabel">Announcements</p>
+                    <h2>Stay informed with updates made for your student type</h2>
+                </div>
+            </div>
             <div class="announcementWrapper">
               <div class="cardsWrapper">
-                  <div class="announcementCards">
-                    <img src="" alt="">
-                    <span>&#8596;</span>
+                  <div class="announcementCards" data-visibility="general">
+                    <img src="https://dummyimage.com/600x360/1e22aa/ffffff&text=General+Announcement" alt="General announcement">
+                    <div class="announcementCardContent">
+                      <span class="announcementCardType">General</span>
+                      <h3>Campus-wide update</h3>
+                      <p>All students can view the latest campus announcements, schedule changes, and safety reminders.</p>
+                    </div>
                   </div>
-                  <div class="announcementCards">
-                    <img src="" alt="">
-                    <span>&#8596;</span>
+                  <div class="announcementCards" data-visibility="school">
+                    <img src="https://dummyimage.com/600x360/3cdbc0/ffffff&text=School+Announcement" alt="School announcement">
+                    <div class="announcementCardContent">
+                      <span class="announcementCardType">School</span>
+                      <h3>Academic advisory</h3>
+                      <p>Important school news, academic deadlines, and program announcements for your cohort.</p>
+                    </div>
                   </div>
-                  <div class="announcementCards">
-                    <img src="" alt="">
-                    <span>&#8596;</span>
+                  <div class="announcementCards" data-visibility="school">
+                    <img src="https://dummyimage.com/600x360/685bc7/ffffff&text=School+Notice" alt="School notice">
+                    <div class="announcementCardContent">
+                      <span class="announcementCardType">School</span>
+                      <h3>Student services update</h3>
+                      <p>Information on student support services, campus facilities, and school-wide activities.</p>
+                    </div>
                   </div>
-                  <div class="announcementCards">
-                    <img src="" alt="">
-                    <span>&#8596;</span>
+                  <div class="announcementCards it-only" data-visibility="it">
+                    <img src="https://dummyimage.com/600x360/ff7f50/ffffff&text=IT+Exclusive" alt="IT exclusive announcement">
+                    <div class="announcementCardContent">
+                      <span class="announcementCardType">IT Exclusive</span>
+                      <h3>IT department highlights</h3>
+                      <p>Tools, competitions, and lab updates curated especially for IT students.</p>
+                    </div>
                   </div>
               </div>
               <div class="dynamicLateralScroll">
