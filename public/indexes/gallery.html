@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NEXI Network | Event Gallery</title>
+    <link rel="stylesheet" href="../style/galleryPage.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@100..900&display=swap"
+    />
+    <script
+      src="https://kit.fontawesome.com/e75db7a5dd.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+
+  <body>
+    <header id="header">
+      <div class="headerContainer">
+        <div class="headerWrapper">
+          <div class="headerLogo">
+            <a href="../index.html"
+              ><img src="../Assets/imgs/Logo.png" alt="NEXI Logo"
+            /></a>
+          </div>
+          <div class="headerMenu">
+            <button
+              id="menuToggle"
+              class="menuToggle"
+              type="button"
+              aria-label="Toggle menu"
+            >
+              <span></span><span></span><span></span>
+            </button>
+            <nav class="headerList" id="headerList">
+              <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="./about.html">About</a></li>
+                <li><a href="#">Newsfeed</a></li>
+                <li><a href="#">Contact</a></li>
+                <li id="authSection">
+                  <a href="./indexes/login.html" id="authLink"><i class="fa-regular fa-user"></i></a>
+                  <span id="authUserName" class="auth-user-name" hidden></span>
+                  <button type="button" id="signOutButton" class="sign-out-btn" hidden>Sign Out</button>
+                </li>
+              </ul>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </header>
+    
+    <section class="about">
+      <div class="aboutPage">
+        <div class="container">
+          <div class="aboutWrapper">
+            <div class="aboutContent">
+              <h1>Event Gallery</h1>
+              <h5>Forging the Core of Excellence and Innovation</h5>
+              <p>
+                <span id="integrity">Integrity</span
+                ><span id="bulletOne">•</span
+                ><span id="innovation">Innovation</span
+                ><span id="bulletTwo">•</span><span id="impact">Impact</span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section style="padding: 40px; text-align: center">
+      <h2>A.Y. 2024-2025</h2>
+      <table border="1" width="80%" align="center">
+        <tr>
+          <td>
+            <img
+              src="../Assets/imgs/gallery/event01.png"
+              class="eventThumbnail"
+              data-event="1"
+              alt="Event 1"
+            />
+          </td>
+          <td>
+            <img
+              src="../Assets/imgs/gallery/event02.png"
+              class="eventThumbnail"
+              data-event="2"
+              alt="Event 2"
+            />
+          </td>
+          <td>
+            <img
+              src="../Assets/imgs/gallery/event03.png"
+              class="eventThumbnail"
+              data-event="3"
+              alt="Event 3"
+            />
+          </td>
+          <td>
+            <img
+              src="../Assets/imgs/gallery/event04.png"
+              class="eventThumbnail"
+              data-event="4"
+              alt="Event 4"
+            />
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <img
+              src="../Assets/imgs/gallery/event05.png"
+              class="eventThumbnail"
+              data-event="5"
+              alt="Event 5"
+            />
+          </td>
+          <td>
+            <img
+              src="../Assets/imgs/gallery/event06.png"
+              class="eventThumbnail"
+              data-event="6"
+              alt="Event 6"
+            />
+          </td>
+          <td>
+            <img
+              src="../Assets/imgs/gallery/event07.png"
+              class="eventThumbnail"
+              data-event="7"
+              alt="Event 7"
+            />
+          </td>
+          <td>
+            <img
+              src="../Assets/imgs/gallery/event08.png"
+              class="eventThumbnail"
+              data-event="8"
+              alt="Event 8"
+            />
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <img
+              src="../Assets/imgs/gallery/event09.png"
+              class="eventThumbnail"
+              data-event="9"
+              alt="Event 9"
+            />
+          </td>
+          <td>
+            <img
+              src="../Assets/imgs/gallery/event10.png"
+              class="eventThumbnail"
+              data-event="10"
+              alt="Event 10"
+            />
+          </td>
+          <td>
+            <img
+              src="../Assets/imgs/gallery/event11.png"
+              class="eventThumbnail"
+              data-event="11"
+              alt="Event 11"
+            />
+          </td>
+          <td></td>
+        </tr>
+      </table>
+      <br /><br />
+      <table border="1" width="80%" align="center">
+        <tr>
+          <td colspan="2">
+            <h3 id="eventTitle">*event name*</h3>
+          </td>
+        </tr>
+        <tr>
+          <td width="70%">
+            <!-- alt="Event main image" --><img
+              id="mainImage"
+              style="width: 300px; height: 300px"
+            />
+            <p>*photo clicked from table on right*</p>
+          </td>
+          <td width="30%" id="thumbnailContainer"></td>
+        </tr>
+        <tr>
+          <td colspan="2">
+            <p id="eventDesc">*event description & details*</p>
+          </td>
+        </tr>
+      </table>
+    </section>
+
+    <script type="module" src="../script/gallery.js"></script>
+    <script type="module" src="../script/header.js"></script>
+  </body>
+</html>

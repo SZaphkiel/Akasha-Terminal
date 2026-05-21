@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEXI Network | Sign In / Sign Up</title>
+  <link rel="stylesheet" href="../style/loginPage.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@100..900&display=swap" />
+  <script src="https://kit.fontawesome.com/e75db7a5dd.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+  <div class="main-bg">
+    <div class="card-container">
+      <!-- SIGNUP FORM -->
+      <div class="form-side signup-form" id="signupForm">
+        <a href="../index.html" class="back-link">&lsaquo; Back to Home</a>
+        <h2>Sign Up</h2>
+        <form id="signupFormEl" novalidate>
+          <div class="input-field">
+            <label for="signupEmail">Email</label>
+            <input type="email" name="email" id="signupEmail" autocomplete="email" required />
+            <span class="field-error" id="signupEmailError"></span>
+            <span class="field-hint">Must end with @sanpablo.sti.edu.ph</span>
+          </div>
+          <div class="row">
+            <div class="input-field">
+              <label for="signupFirstName">First name</label>
+              <input type="text" name="firstName" id="signupFirstName" autocomplete="given-name" required />
+              <span class="field-error" id="signupFirstNameError"></span>
+            </div>
+            <div class="input-field">
+              <label for="signupLastName">Last name</label>
+              <input type="text" name="lastName" id="signupLastName" autocomplete="family-name" required />
+              <span class="field-error" id="signupLastNameError"></span>
+            </div>
+          </div>
+          <div class="row">
+            <div class="input-field">
+              <label for="signupMiddleInitial">Middle initial</label>
+              <input type="text" name="middleInitial" id="signupMiddleInitial" maxlength="1" />
+            </div>
+            <div class="input-field">
+              <label for="signupSuffix">Suffix</label>
+              <input type="text" name="suffix" id="signupSuffix" />
+            </div>
+          </div>
+          <div class="input-field">
+            <label for="signupPassword">Password</label>
+            <input type="password" name="password" id="signupPassword" minlength="8" autocomplete="new-password"
+              required />
+            <span class="field-error" id="signupPasswordError"></span>
+            <div class="password-strength" id="passwordStrength" hidden>
+              <div class="strength-bar">
+                <div class="strength-fill" id="strengthFill"></div>
+              </div>
+              <span class="strength-label" id="strengthLabel"></span>
+            </div>
+          </div>
+          <div class="input-field">
+            <label for="signupConfirmPassword">Confirm password</label>
+            <input type="password" name="confirmPassword" id="signupConfirmPassword" minlength="8"
+              autocomplete="new-password" required />
+            <span class="field-error" id="signupConfirmPasswordError"></span>
+          </div>
+          <div class="checkbox-field">
+            <input type="checkbox" id="rememberMe1" name="rememberMe" />
+            <label for="rememberMe1">Remember me</label>
+          </div>
+          <button type="submit" class="submit-btn" id="signupSubmitBtn">Sign Up</button>
+        </form>
+
+        <div class="form-message" id="signupMessage" hidden></div>
+        <p class="toggle-text">
+          Already have an account?
+          <button type="button" class="tab-toggle" data-tab="signin">Sign In</button>
+        </p>
+      </div>
+
+      <!-- CENTER LOGO -->
+      <div class="logo-center">
+        <img src="../Assets/imgs/Logo.png" alt="NEXI Network Logo" />
+      </div>
+
+      <!-- SIGNIN FORM -->
+      <div class="form-side signin-form hidden" id="signinForm">
+        <h2>Sign In</h2>
+        <form id="signinFormEl" novalidate>
+          <div class="input-field">
+            <label for="signinEmail">Email</label>
+            <input type="email" name="email" id="signinEmail" autocomplete="email" required />
+            <span class="field-error" id="signinEmailError"></span>
+          </div>
+          <div class="input-field">
+            <label for="signinPassword">Password</label>
+            <div class="password-input-wrapper">
+              <input type="password" name="password" id="signinPassword" autocomplete="current-password" required />
+              <button type="button" class="password-toggle" aria-label="Show password" tabindex="-1">
+                <i class="fa-regular fa-eye"></i>
+              </button>
+            </div>
+            <span class="field-error" id="signinPasswordError"></span>
+          </div>
+          <div class="checkbox-field">
+            <input type="checkbox" id="rememberMe2" name="rememberMe" />
+            <label for="rememberMe2">Remember me</label>
+            <a href="#" class="forgot-link">Forgot Password?</a>
+          </div>
+          <button type="submit" class="submit-btn" id="signinSubmitBtn">Sign In</button>
+        </form>
+
+        <div class="form-message" id="signinMessage" hidden></div>
+        <p class="toggle-text">
+          Don't have an account?
+          <button type="button" class="tab-toggle" data-tab="signup">Sign Up</button>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="../script/login.js"></script>
+</body>
+</html>

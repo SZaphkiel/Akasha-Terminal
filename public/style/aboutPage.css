@@ -1,165 +1,32 @@
-/* -------------RESETS------------- */
-/*Resets are used for overwriting default html tag properties*/
-* {
-  -webkit-box-sizing: border-box;
-  -moz-box-sizing: border-box;
-  box-sizing: border-box;
-}
-*:before,
-*:after {
-  -webkit-box-sizing: border-box;
-  -moz-box-sizing: border-box;
-  box-sizing: border-box;
-}
-html,
-body,
-div,
-span,
-applet,
-object,
-iframe,
-h1,
-h2,
-h3,
-h4,
-h5,
-h6,
-p,
-blockquote,
-pre,
-a,
-abbr,
-acronym,
-address,
-big,
-cite,
-code,
-del,
-dfn,
-em,
-font,
-ins,
-kbd,
-q,
-s,
-samp,
-small,
-strike,
-strong,
-sub,
-sup,
-tt,
-var,
-dl,
-dt,
-dd,
-ol,
-ul,
-li,
-fieldset,
-form,
-label,
-legend,
-table,
-caption,
-tbody,
-tfoot,
-thead,
-tr,
-th,
-td {
-  border: 0;
-  font-family: inherit;
-  font-size: 100%;
-  font-style: inherit;
-  font-weight: inherit;
-  margin: 0;
-  outline: 0;
-  padding: 0;
-  vertical-align: baseline;
-  scroll-behavior: smooth;
-  list-style: none;
-}
-html {
-  font-size: 62.5%;
-  height: 100%;
-}
-body {
-  color: #2b2b2b;
-  font-family: "Poppins", sans-serif;
-  font-size: 1.6rem;
-  overflow-x: hidden;
-  line-height: 1.4;
-}
-table {
-  border-collapse: collapse;
-  border-spacing: 0;
-}
-article,
-aside,
-footer,
-header,
-nav,
-section,
-time {
-  display: block;
-}
-a {
-  text-decoration: none;
-}
+@import url("./reset.css");
 
-img {
-  width: 100px;
-  height: 100px;
-}
-body {
-  font-family: "Roboto";
-}
-:root {
-  --integrity: #685bc7;
-  --innovation: #1e22aa;
-  --impact: #3cdbc0;
-}
-
-#header {
-  background-color: var(--innovation);
-}
-
-.headerWrapper {
-  display: flex;
-  align-items: center;
-  justify-content: space-around;
-}
-.headerList ul {
-  display: flex;
-  flex-direction: row;
-  gap: 1.2rem;
-}
-.headerList ul li a {
-  color: white;
-}
-/* Facade page */
+/* --- FACADE PAGE --- */
 .nexiWrapper {
   display: grid;
   grid-template-columns: 2fr 1fr;
 }
+
 .nexiDescription {
   margin: 100px;
   display: flex;
   align-items: center;
   justify-content: start;
 }
+
 .nexiDescription ul li {
   margin: 25px;
 }
+
 .nexiDescription ul li h1 {
   font-weight: 800;
   font-size: 4.5rem;
 }
+
 .nexiDescription ul li h2 {
   font-weight: 500;
   font-size: 3.5rem;
 }
+
 .nexiDescription ul li a {
   text-align: center;
   background-color: var(--innovation);
@@ -167,7 +34,8 @@ body {
   padding: 10px;
   border-radius: 8px;
 }
-/* About Section */
+
+/* --- ABOUT SECTION --- */
 .about {
   height: 300px;
   display: flex;
@@ -176,17 +44,8 @@ body {
   align-items: center;
   text-align: center;
   color: white;
-  background:
-    radial-gradient(
-      circle at 40% 45%,
-      rgba(60, 219, 192, 0.75),
-      transparent 45%
-    ),
-    radial-gradient(
-      circle at 75% 50%,
-      rgba(80, 120, 255, 0.25),
-      transparent 55%
-    ),
+  background: radial-gradient(circle at 40% 45%, rgba(60, 219, 192, 0.75), transparent 45%),
+    radial-gradient(circle at 75% 50%, rgba(80, 120, 255, 0.25), transparent 55%),
     linear-gradient(160deg, #2e3192 0%, #1b2bbf 45%, #2e3192 100%);
 }
 
@@ -203,21 +62,21 @@ body {
   opacity: 0.95;
 }
 
-#Integrity {
+#integrity {
   color: var(--integrity);
   font-size: 18px;
   font-weight: 500;
   letter-spacing: 0.2rem;
 }
 
-#Innovation {
+#innovation {
   color: var(--innovation);
   font-size: 18px;
   font-weight: 500;
   letter-spacing: 0.2rem;
 }
 
-#Impact {
+#impact {
   color: var(--impact);
   font-size: 18px;
   font-weight: 500;
@@ -238,6 +97,7 @@ body {
   letter-spacing: 0.2rem;
 }
 
+/* --- CARDS SECTION --- */
 .cards {
   display: flex;
   justify-content: center;
@@ -267,8 +127,7 @@ body {
   transform: translateY(-10px);
 }
 
-/* Team */
-
+/* --- TEAM SECTION --- */
 #teamSection {
   background: linear-gradient(135deg, #2e2aa5, #3b2dbd);
   padding: 60px 20px;
@@ -298,16 +157,11 @@ body {
   background: rgba(255, 255, 255, 0.15);
   backdrop-filter: blur(10px);
   border: 1px solid rgba(255, 255, 255, 0.2);
-}
-
-.teamCard {
   width: 170px;
   border-radius: 16px;
   overflow: hidden;
-
   background: #ffffff;
   border: 1px solid #e5e5e5;
-
   transition: all 0.3s ease;
 }
 
@@ -355,14 +209,11 @@ body {
 .emailIcon {
   color: #ffffff;
   background: #3b2dbd;
-
   width: 32px;
   height: 32px;
-
   display: flex;
   align-items: center;
   justify-content: center;
-
   border-radius: 50%;
   transition: all 0.3s ease;
 }
@@ -377,14 +228,17 @@ body {
   justify-content: center;
   text-align: justify;
 }
+
 .cardContent p {
   margin-top: 8px;
 }
+
 .cardContent #visionText {
   margin-top: 8px;
   text-align: justify;
 }
 
+/* --- RESPONSIVE DESIGN --- */
 @media (max-width: 768px) {
   .teamCard {
     width: 140px;

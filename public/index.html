@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NEXI Network</title>
+    <link rel="stylesheet" href="./style/homePage.css" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@100..900&display=swap" />
+    <script src="https://kit.fontawesome.com/e75db7a5dd.js" crossorigin="anonymous"></script>
+  </head>
+
+  <body>
+    <header id="header">
+      <div class="headerContainer">
+        <div class="headerWrapper">
+          <div class="headerLogo">
+            <a href="#"><img src="./Assets/imgs/Logo.png" alt="NEXI Logo" /></a>
+          </div>
+          <div class="headerMenu">
+            <button id="menuToggle" class="menuToggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="headerList">
+              <span></span>
+              <span></span>
+              <span></span>
+            </button>
+            <nav class="headerList" id="headerList" aria-label="Main navigation">
+              <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="./indexes/about.html">About</a></li>
+                <li><a href="">Newsfeed</a></li>
+                <li><a href="">Contact</a></li>
+                <li id="authSection">
+                  <a href="./indexes/login.html" id="authLink"><i class="fa-regular fa-user"></i></a>
+                  <span id="authUserName" class="auth-user-name" hidden></span>
+                  <button type="button" id="signOutButton" class="sign-out-btn" hidden>Sign Out</button>
+                </li>
+              </ul>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div id="nexiHome">
+      <div class="nexiContainer">
+        <div class="nexiWrapper">
+          <div class="nexiDescription">
+            <ul>
+              <li><h1>Next Evolution Executives and Innovator's Network</h1></li>
+              <li><h2>- NEXI Network</h2></li>
+              <li>
+                <p>We, the members of the Next Evolution Executives and Innovators' Network, bounded together at the center of common interests and principles, believing in the essence of integrity and excellence as potential industry leaders, promoting research and development for sustainable technological innovations, and establishing impacts to the Institution and the Organization, do hereby ordain and promulgate this constitution so that our vision and mission be realized to the full extent.</p>
+              </li>
+              <li><a href="">More <span>&#8599;</span></a></li>
+            </ul>
+          </div>
+          <div class="nexiImages">
+            <img src="./Assets/imgs/wip pic.png" alt="" />
+            <img src="./Assets/imgs/wip pic.png" alt="" />
+            <img src="./Assets/imgs/wip pic.png" alt="" />
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="scrollingText">
+      <div class="scrollingTextContainer">
+        <div class="scrollingTextWrapper">
+          <div id="announcementGif">
+            <img src="Assets/imgs/nexiAnnouncements.gif" alt="Announcements Banner" />
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="announcements">
+      <div class="announcementContainer">
+        <div class="announcementHeader">
+          <div>
+            <p class="sectionLabel">Announcements</p>
+            <h2>Stay informed with updates made for your student type</h2>
+          </div>
+        </div>
+        <div class="announcementWrapper">
+          <div class="cardsWrapper">
+            <div class="announcementCards" data-visibility="general">
+              <img src="./Assets/imgs/wip pic.png" alt="General announcement" />
+              <div class="announcementCardContent">
+                <span class="announcementCardType">General</span>
+                <h3>Campus-wide update</h3>
+                <p>All students can view the latest campus announcements, schedule changes, and safety reminders.</p>
+              </div>
+            </div>
+            <div class="announcementCards" data-visibility="school">
+              <img src="./Assets/imgs/wip pic.png" alt="School announcement" />
+              <div class="announcementCardContent">
+                <span class="announcementCardType">School</span>
+                <h3>Academic advisory</h3>
+                <p>Important school news, academic deadlines, and program announcements for your cohort.</p>
+              </div>
+            </div>
+            <div class="announcementCards" data-visibility="school">
+              <img src="./Assets/imgs/wip pic.png" alt="School notice" />
+              <div class="announcementCardContent">
+                <span class="announcementCardType">School</span>
+                <h3>Student services update</h3>
+                <p>Information on student support services, campus facilities, and school-wide activities.</p>
+              </div>
+            </div>
+            <div class="announcementCards it-only" data-visibility="it">
+              <img src="./Assets/imgs/wip pic.png" alt="IT exclusive announcement" />
+              <div class="announcementCardContent">
+                <span class="announcementCardType">IT Exclusive</span>
+                <h3>IT department highlights</h3>
+                <p>Tools, competitions, and lab updates curated especially for IT students.</p>
+              </div>
+            </div>
+          </div>
+          <div class="dynamicLateralScroll">
+            <span class="pageReact"></span>
+            <span class="pageReact"></span>
+            <span class="pageReact"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="newsFeed">
+      <div class="newsFeedContainer">
+        <div class="newsFeedWrapper">
+          <div class="newsFeedTitle">
+            <h1>Events</h1>
+            <a href="">View more ></a>
+          </div>
+          <div class="eventsCardsGrid">
+            <div class="featuredEvent">
+              <div class="featuredEventMedia"></div>
+              <div class="featuredEventDetails">
+                <div>
+                  <p class="featuredEventLabel">Featured Event</p>
+                  <h2>Random event</h2>
+                  <p>Connect with executives, innovators, and partners at the premier industry event of the year.</p>
+                </div>
+                <div class="featuredEventMeta">
+                  <span class="featuredEventDate">October 8, 2036</span
+                  ><span class="featuredEventTime">9:00 AM — 10:00 AM</span>
+                </div>
+              </div>
+            </div>
+            <div class="sideEvents">
+              <div class="eventCard">
+                <div class="eventCardMarker"></div>
+                <div class="eventCardInfo">
+                  <h3>Board Meeting</h3>
+                  <span>October 8 • 9:00 AM</span>
+                </div>
+              </div>
+              <div class="eventCard">
+                <div class="eventCardMarker"></div>
+                <div class="eventCardInfo">
+                  <h3>Strategy Workshop</h3>
+                  <span>October 10 • 11:00 AM</span>
+                </div>
+              </div>
+              <div class="eventCard">
+                <div class="eventCardMarker"></div>
+                <div class="eventCardInfo">
+                  <h3>Investor Briefing</h3>
+                  <span>October 12 • 2:00 PM</span>
+                </div>
+              </div>
+              <div class="eventCard">
+                <div class="eventCardMarker"></div>
+                <div class="eventCardInfo">
+                  <h3>Launch Preview</h3>
+                  <span>October 14 • 4:00 PM</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="calendar">
+      <div class="calendarContainer">
+        <div class="calendarWrapper">
+          <div class="mainCalendar">
+            <div class="calendarEvents">
+              <div class="calendarEventsTitle">
+                <h2>Events</h2>
+              </div>
+              <div class="calendarEventSelector">
+                <select name="eventsView" id="eventsView">
+                  <option value="month">Month</option>
+                  <option value="week">Week</option>
+                  <option value="day">Day</option>
+                </select>
+              </div>
+              <div id="eventList" class="eventList" aria-live="polite" aria-atomic="true"></div>
+            </div>
+            <div class="calendarDate">
+              <div class="currentMonthYear">
+                <h2 id="monthYear" aria-live="polite"></h2>
+                <div class="calendarMonthNav">
+                  <button id="prevMonth" aria-label="Previous month">&#10094;</button>
+                  <button id="nextMonth" aria-label="Next month">&#10095;</button>
+                </div>
+              </div>
+              <div class="weekDays">
+                <span>Mo</span>
+                <span>Tu</span>
+                <span>We</span>
+                <span>Th</span>
+                <span>Fr</span>
+                <span>Sa</span>
+                <span>Su</span>
+              </div>
+              <div id="calendarDays" role="grid" aria-label="Calendar days"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="gallery">
+      <div class="galleryContainer">
+        <div class="galleryWrapper">
+          <div class="galleryHead">
+            <div class="galleryTitle">
+              <p>Gallery</p>
+              <h2>Featured moments from our programs</h2>
+            </div>
+            <a class="galleryLink" href="./indexes/gallery.html">Open full gallery</a>
+          </div>
+          <div class="galleryShowcase">
+            <div class="gallerySlideArea">
+              <div class="gallerySlides" id="gallerySlides">
+                <a class="gallerySlide gallerySlide--active" href="./indexes/gallery.html" style="background-image: linear-gradient(180deg, rgba(30, 34, 170, 0.22), rgba(0, 0, 0, 0.32)), url(&quot;https://dummyimage.com/900x520/1e22aa/ffffff&text=Summit&quot;);">
+                  <div class="gallerySlideInfo">
+                    <h3>Discover top moments and connections</h3>
+                  </div>
+                </a>
+                <a class="gallerySlide" href="./indexes/gallery.html" style="background-image: linear-gradient(180deg, rgba(56, 219, 192, 0.22), rgba(0, 0, 0, 0.32)), url(&quot;https://dummyimage.com/900x520/3cdbc0/ffffff&text=Workshop&quot;);">
+                  <div class="gallerySlideInfo">
+                    <h3>See the conversations that shaped the year</h3>
+                  </div>
+                </a>
+                <a class="gallerySlide" href="./indexes/gallery.html" style=" background-image: linear-gradient(180deg, rgba(104, 91, 199, 0.22), rgba(0, 0, 0, 0.32)), url(&quot;https://dummyimage.com/900x520/685bc7/ffffff&text=Networking&quot;);">
+                  <div class="gallerySlideInfo">
+                    <h3>Browse the gallery for every highlight</h3>
+                  </div>
+                </a>
+              </div>
+              <div class="galleryFooter">
+                <div class="galleryDots" id="galleryDots"></div>
+              </div>
+            </div>
+            <button class="galleryToggle" type="button" aria-label="Pause slideshow">
+              <svg class="galleryProgressRing" width="54" height="54" viewBox="0 0 54 54">
+                <circle cx="27" cy="27" r="23" class="galleryProgressBackground"></circle>
+                <circle cx="27" cy="27" r="23" class="galleryProgressFill" id="galleryProgressFill"></circle>
+              </svg>
+              <svg class="galleryToggleIcon" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                <path id="galleryIconPause" d="M4 7c0-1.414 0-2.121.44-2.56C4.878 4 5.585 4 7 4s2.121 0 2.56.44C10 4.878 10 5.585 10 7v10c0 1.414 0 2.121-.44 2.56C9.122 20 8.415 20 7 20s-2.121 0-2.56-.44C4 19.122 4 18.415 4 17zm10 0c0-1.414 0-2.121.44-2.56C14.878 4 15.585 4 17 4s2.121 0 2.56.44C20 4.878 20 5.585 20 7v10c0 1.414 0 2.121-.44 2.56c-.439.44-1.146.44-2.56.44s-2.121 0-2.56-.44C14 19.122 14 18.415 14 17z" />
+                <path id="galleryIconPlay" style="display: none" d="M18.89 12.846c-.353 1.343-2.023 2.292-5.364 4.19c-3.23 1.835-4.845 2.752-6.146 2.384a3.25 3.25 0 0 1-1.424-.841C5 17.614 5 15.743 5 12s0-5.614.956-6.579a3.25 3.25 0 0 1 1.424-.84c1.301-.37 2.916.548 6.146 2.383c3.34 1.898 5.011 2.847 5.365 4.19a3.3 3.3 0 0 1 0 1.692Z" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer id="footer">
+      <div class="footerContainer">
+        <div class="footerWrapper">
+          <div class="footerTitle">
+            <h2>Contact Us</h2>
+          </div>
+          <div class="footerContent">
+            <div class="footerInputs">
+              <form action="#" method="post" novalidate>
+                <fieldset>
+                  <div class="yourContact">
+                    <label for="fullname" class="sr-only">Full Name</label>
+                    <input type="text" name="fullname" id="fullname" placeholder="Juan Dela Cruz" required />
+                    <label for="email" class="sr-only">Email</label>
+                    <input type="email" name="email" id="email" autocomplete="email" placeholder="juan@sanpablo.sti.edu.ph" required />
+                  </div>
+                  <div class="yourMessage">
+                    <label for="subject" class="sr-only">Subject</label>
+                    <input type="text" name="subject" id="subject" placeholder="Add a Subject" required />
+                    <label for="message" class="sr-only">Message</label>
+                    <textarea name="message" id="message" placeholder="Your Message..." rows="10" cols="50" required></textarea>
+                  </div>
+                  <div class="submitButton">
+                    <button type="submit" name="submitBtn" id="submitBtn">Send Message</button>
+                  </div>
+                </fieldset>
+              </form>
+            </div>
+            <div class="footerContacts">
+              <ul>
+                <li>
+                  <a href="https://www.facebook.com/nexi.network" aria-label="Visit our Facebook page">
+                    <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+                    NEXI Network
+                  </a>
+                </li>
+                <li><i class="fa-solid fa-phone" aria-hidden="true"></i>0909 999 9999</li>
+                <li>
+                  <a href="mailto:nexi_network@sanpablo.sti.edu.ph">
+                    <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+                    nexi_network@sanpablo.sti.edu.ph
+                  </a>
+                </li>
+                <li>
+                  <a href="https://maps.app.goo.gl/SzcF7a7cjjSJKN1Z6" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                    4000 Lopez Jaena St, San Pablo City, Laguna
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <div id="entryModal" class="entryModal" aria-modal="true" role="dialog" aria-labelledby="entryModalTitle">
+      <div class="entryModalBackdrop"></div>
+      <div class="entryModalPanel">
+        <div class="entryModalHeader">
+          <p class="modalLabel">Welcome</p>
+          <h2 id="entryModalTitle">Enter NEXI Network</h2>
+          <p class="modalDescription">
+            Choose how to access the site. Continue as guest to unlock regular viewing, or sign in to go to the login
+            page.
+          </p>
+        </div>
+        <div class="entryModalActions">
+          <button type="button" id="guestEntryButton" class="modalActionButton">Enter as Guest</button
+          ><button type="button" id="signInToggleButton" class="modalActionButton secondary">Sign In</button>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="./script/index.js"></script>
+  </body>
+</html>
