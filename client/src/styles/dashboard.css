@@ -1,0 +1,310 @@
+/* ── Member Dashboard ── */
+.dashboardPage {
+  min-height: 100vh;
+}
+
+/* ── Hero Banner ── */
+.dashboardHero {
+  padding: 100px var(--space-lg) var(--space-3xl);
+  text-align: center;
+  color: white;
+  background:
+    radial-gradient(circle at 35% 50%, rgba(60, 219, 192, 0.6), transparent 45%),
+    radial-gradient(circle at 70% 40%, rgba(104, 91, 199, 0.3), transparent 50%),
+    linear-gradient(160deg, #2e3192 0%, #1b2bbf 45%, #2e3192 100%);
+}
+
+.dashboardHeroContent {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.dashboardHero h1 {
+  font-size: var(--text-h1);
+  margin-bottom: var(--space-md);
+}
+
+.dashboardHero p {
+  font-size: var(--text-body);
+  opacity: 0.9;
+  line-height: 1.7;
+}
+
+/* ── Body Section ── */
+.dashboardBody {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: var(--space-2xl) var(--space-lg) var(--space-3xl);
+}
+
+/* ── Profile Card (full width) ── */
+.dashboardProfileCard {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-lg);
+  background: white;
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg) var(--space-xl);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+  margin-bottom: var(--space-lg);
+  border: 1px solid #f0f0f0;
+}
+
+.dashboardProfileLeft {
+  display: flex;
+  align-items: center;
+  gap: var(--space-lg);
+}
+
+.dashboardAvatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #e8e8ff;
+  flex-shrink: 0;
+}
+
+.dashboardAvatarPlaceholder {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #e8e8ff, #f0f0f0);
+  border: 3px solid #e0e0e0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--innovation);
+  font-size: 2.2rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.dashboardProfileInfo h2 {
+  font-size: var(--text-h4);
+  margin-bottom: 2px;
+  color: #222;
+}
+
+.dashboardProfileInfo p {
+  font-size: var(--text-small);
+  color: #888;
+  margin-bottom: 6px;
+}
+
+.dashboardDeptTag {
+  display: inline-block;
+  padding: 3px 12px;
+  background: rgba(30, 34, 170, 0.08);
+  color: var(--innovation);
+  border-radius: var(--radius-pill);
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.dashboardCardLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 24px;
+  background: var(--innovation);
+  color: white;
+  border-radius: var(--radius-pill);
+  font-size: var(--text-small);
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dashboardCardLink:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(30, 34, 170, 0.2);
+}
+
+/* ── Grid ── */
+.dashboardGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-lg);
+  margin-bottom: var(--space-lg);
+}
+
+/* ── Cards ── */
+.dashboardCard {
+  background: white;
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+  border: 1px solid #f0f0f0;
+}
+
+.dashboardCardHeader {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: var(--space-lg);
+  padding-bottom: var(--space-md);
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.dashboardCardIcon {
+  font-size: 1.6rem;
+  color: var(--innovation);
+}
+
+.dashboardCardHeader h2 {
+  font-size: var(--text-h4);
+  margin: 0;
+}
+
+/* ── List Items ── */
+.dashboardList {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.dashboardListItem {
+  padding: 12px 0;
+  border-bottom: 1px solid #f5f5f5;
+}
+
+.dashboardListItem:last-child {
+  border-bottom: none;
+}
+
+.dashboardListItem h3 {
+  font-size: var(--text-small);
+  font-weight: 600;
+  margin-bottom: 2px;
+  color: #333;
+}
+
+.dashboardListItem p {
+  font-size: 1.2rem;
+  color: #999;
+}
+
+/* ── Empty State ── */
+.dashboardEmptyState {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: var(--space-2xl) 0;
+  color: #ccc;
+}
+
+.dashboardEmptyIcon {
+  font-size: 2.8rem;
+  opacity: 0.5;
+}
+
+.dashboardEmptyState p {
+  font-size: var(--text-small);
+  color: #aaa;
+}
+
+/* ── Quick Links ── */
+.dashboardQuickLinksSection {
+  margin-top: var(--space-sm);
+}
+
+.dashboardQuickLinksSection h2 {
+  font-size: var(--text-h4);
+  margin-bottom: var(--space-md);
+}
+
+.dashboardQuickLinksGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-md);
+}
+
+.dashboardQuickLinkCard {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+  padding: var(--space-lg) var(--space-xl);
+  background: white;
+  border-radius: var(--radius-lg);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+  border: 1px solid #f0f0f0;
+  text-decoration: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.dashboardQuickLinkCard:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+  border-color: var(--innovation);
+}
+
+.dashboardQuickLinkLabel {
+  font-size: var(--text-small);
+  font-weight: 600;
+  color: #333;
+}
+
+.dashboardQuickLinkArrow {
+  font-size: 1.4rem;
+  color: var(--innovation);
+  transition: transform 0.2s ease;
+}
+
+.dashboardQuickLinkCard:hover .dashboardQuickLinkArrow {
+  transform: translateX(4px);
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  .dashboardHero {
+    padding: 80px var(--space-md) var(--space-2xl);
+  }
+
+  .dashboardHero h1 {
+    font-size: var(--text-h2);
+  }
+
+  .dashboardBody {
+    padding: var(--space-xl) var(--space-md) var(--space-2xl);
+  }
+
+  .dashboardProfileCard {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: var(--space-lg);
+  }
+
+  .dashboardGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboardQuickLinksGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .dashboardHero {
+    padding: 70px var(--space-md) var(--space-xl);
+  }
+
+  .dashboardHero h1 {
+    font-size: var(--text-h3);
+  }
+
+  .dashboardProfileLeft {
+    gap: var(--space-md);
+  }
+
+  .dashboardAvatar,
+  .dashboardAvatarPlaceholder {
+    width: 60px;
+    height: 60px;
+    font-size: 1.8rem;
+  }
+}

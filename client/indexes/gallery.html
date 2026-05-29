@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NEXI Network | Event Gallery</title>
+    <link rel="stylesheet" href="../style/galleryPage.css" />
+    <link rel="stylesheet" href="../style/reset.css" />
+    <link rel="stylesheet" href="../style/header.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@100..900&family=Poppins:wght@300;400;500;600;700&display=swap"
+    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  </head>
+  <body>
+    <header id="header">
+      <div class="headerContainer">
+        <div class="headerWrapper">
+          <div class="headerLogo">
+            <a href="../index.html">
+              <img src="../Assets/imgs/Logo.png" alt="NEXI Logo" width="180" height="60" />
+            </a>
+          </div>
+          <div class="headerMenu">
+            <button id="menuToggle" class="menuToggle" type="button" aria-label="Toggle menu">
+              <span></span>
+              <span></span>
+              <span></span>
+            </button>
+            <nav class="headerList" id="headerList" aria-label="Main navigation">
+              <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="./about.html">About</a></li>
+                <li><a href="">Newsfeed</a></li>
+                <li><a href="">Contact</a></li>
+                <li><a href="./login.html"><i class="fa-regular fa-user"></i></a></li>
+              </ul>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main>
+    <section class="about">
+      <div class="aboutPage">
+        <div class="container">
+          <div class="aboutWrapper">
+            <div class="aboutContent">
+              <h1>Event Gallery</h1>
+              <h5>Forging the Core of Excellence and Innovation</h5>
+              <p>
+                <span id="integrity">Integrity</span> 
+                <span id="bulletOne">•</span>
+                <span id="innovation">Innovation</span> 
+                <span id ="bulletTwo">•</span>
+                <span id="impact">Impact</span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= GALLERY ================= -->
+
+    <section class="gallerySection" style="padding:40px;text-align:center;">
+
+      <h2>A.Y. 2024-2025</h2>
+
+      <div class="galleryGrid" aria-label="Event gallery grid">
+        <img src="../Assets/imgs/gallery/event01.png" alt="Event 1: Trailblazers" class="galleryThumb" data-event="1" tabindex="0" loading="lazy">
+        <img src="../Assets/imgs/gallery/event02.png" alt="Event 2" class="galleryThumb" data-event="2" tabindex="0" loading="lazy">
+        <img src="../Assets/imgs/gallery/event03.png" alt="Event 3" class="galleryThumb" data-event="3" tabindex="0" loading="lazy">
+        <img src="../Assets/imgs/gallery/event04.png" alt="Event 4" class="galleryThumb" data-event="4" tabindex="0" loading="lazy">
+        <img src="../Assets/imgs/gallery/event05.png" alt="Event 5" class="galleryThumb" data-event="5" tabindex="0" loading="lazy">
+        <img src="../Assets/imgs/gallery/event06.png" alt="Event 6" class="galleryThumb" data-event="6" tabindex="0" loading="lazy">
+        <img src="../Assets/imgs/gallery/event07.png" alt="Event 7" class="galleryThumb" data-event="7" tabindex="0" loading="lazy">
+        <img src="../Assets/imgs/gallery/event08.png" alt="Event 8" class="galleryThumb" data-event="8" tabindex="0" loading="lazy">
+        <img src="../Assets/imgs/gallery/event09.png" alt="Event 9" class="galleryThumb" data-event="9" tabindex="0" loading="lazy">
+        <img src="../Assets/imgs/gallery/event10.png" alt="Event 10" class="galleryThumb" data-event="10" tabindex="0" loading="lazy">
+      </div>
+
+      <div class="galleryDetail" aria-label="Event details">
+        <h3 id="eventTitle">*event name*</h3>
+        <div class="galleryDetailBody">
+          <div class="galleryDetailMain">
+            <img id="mainImage" src="" alt="Selected event image" tabindex="0">
+            <p>*click an event thumbnail above*</p>
+          </div>
+          <div class="galleryDetailThumbs" id="thumbnailContainer"></div>
+        </div>
+        <p id="eventDesc">*event description & details*</p>
+      </div>
+
+    </section>
+
+    <!-- ================= SCRIPT ================= -->
+
+    <script>
+      const eventData = {
+        1: { title: "Trailblazers Event", desc: "Trailblazers event description.", folder: "01_trailblazer" },
+        2: { title: "Event 2", desc: "Description for Event 2", folder: "02_first_day_high" },
+        3: { title: "Event 3", desc: "Description for Event 3", folder: "03_A.Y.2024-2025_graduation" },
+        4: { title: "Event 4", desc: "Description for Event 4", folder: "04_2025_general_assembly" },
+        5: { title: "Event 5", desc: "Description for Event 5", folder: "05_lakan_lakambini" },
+        6: { title: "Event 6", desc: "Description for Event 6", folder: "06_talent_search" },
+        7: { title: "Event 7", desc: "Description for Event 7", folder: "07_nexus_cup" },
+        8: { title: "Event 8", desc: "Description for Event 8", folder: "08_paskong_paslit" },
+        9: { title: "Event 9", desc: "Description for Event 9", folder: "09_innoventure" },
+        10: { title: "Event 10", desc: "Description for Event 10", folder: "10_hack_fleur" }
+      };
+
+      function showEvent(num) {
+        const data = eventData[num];
+        if (!data) return;
+
+        document.getElementById("eventTitle").innerText = data.title;
+        document.getElementById("eventDesc").innerText = data.desc;
+
+        const letters = "abcdefghijklmnopqrst".split("");
+        let html = '<div class="thumbGrid">';
+        letters.forEach(letter => {
+          html += `<img src="../Assets/imgs/gallery/${data.folder}/${letter}.jpg" alt="Thumbnail ${letter.toUpperCase()}" tabindex="0" class="thumbItem" onclick="changeImage(this.src)">`;
+        });
+        html += '</div>';
+
+        document.getElementById("thumbnailContainer").innerHTML = html;
+        document.getElementById("mainImage").src = "";
+      }
+
+      function changeImage(src) {
+        document.getElementById("mainImage").src = src;
+        document.getElementById("mainImage").focus();
+      }
+
+      document.querySelectorAll(".galleryThumb").forEach(img => {
+        img.addEventListener("click", () => showEvent(img.dataset.event));
+        img.addEventListener("keydown", e => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            showEvent(img.dataset.event);
+          }
+        });
+      });
+    </script>
+
+    <script defer src="../script/header.js"></script>
+  </main>
+  </body>
+</html>
