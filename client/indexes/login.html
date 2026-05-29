@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXI Network | Sign In</title>
+    <link rel="stylesheet" href="../style/loginPage.css" />
+    <link rel="stylesheet" href="../style/reset.css" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@100..900&family=Poppins:wght@300;400;500;600;700&display=swap" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+    <main class="mainBg">
+        <div class="cardContainer signin-only">
+            <!-- Logo Center -->
+            <div class="logoCenter">
+                <img src="../Assets/imgs/Logo.png" alt="NEXI Network Logo" width="300" height="200">
+            </div>
+
+            <!-- Sign In Form -->
+            <div class="formSide signinForm" id="signinForm">
+                <a href="../index.html" class="backLink">‹ Back</a>
+                <h2>Sign In</h2>
+                
+                <form action="" method="post" novalidate>
+                    <div class="inputField">
+                        <label for="signinEmail">Email</label>
+                        <input type="email" id="signinEmail" required autocomplete="email">
+                        <span class="fieldError" id="signinEmailError"></span>
+                    </div>
+
+                    <div class="inputField">
+                        <label for="signinPassword">Password</label>
+                        <div class="passwordWrapper">
+                            <input type="password" id="signinPassword" required minlength="12" autocomplete="current-password">
+                            <button type="button" class="passwordToggle" id="signinPasswordToggle" aria-label="Toggle password visibility" tabindex="-1">
+                                <i class="fa-regular fa-eye"></i>
+                            </button>
+                        </div>
+                        <span class="fieldError" id="signinPasswordError"></span>
+                    </div>
+
+                    <div class="checkboxField">
+                        <input type="checkbox" id="rememberMe2">
+                        <label for="rememberMe2">Remember me</label>
+                        <a href="#" class="forgotLink">Forgot Password?</a>
+                    </div>
+
+                    <div class="feedbackErrors"></div>
+
+                    <button type="submit" class="submitBtn">Sign In</button>
+                </form>
+
+                <p class="toggleText" aria-live="polite">Don't have an account? <a href="./signup.html" class="tabToggle">Sign Up</a></p>
+            </div>
+        </div>
+
+    <script defer src="../script/login.js"></script>
+  </main>
+</body>
+</html>

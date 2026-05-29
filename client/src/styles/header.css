@@ -1,0 +1,627 @@
+
+#header{
+    background-color: var(--innovation);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+#header.scrolled{
+    background-color: rgba(30, 34, 170, 0.85);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    box-shadow: 0 4px 30px rgba(0,0,0,0.25);
+}
+
+body.menuOpen{
+    overflow: hidden;
+}
+
+.menuOverlay{
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 99;
+}
+
+body.menuOpen .menuOverlay{
+    display: block;
+}
+
+.headerWrapper{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    padding: 0 var(--space-lg);
+    height: 60px;
+}
+.headerMenu{
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    margin-left: auto;
+    height: 100%;
+}
+.menuToggle{
+    display:none;
+    border:none;
+    background:none;
+    cursor:pointer;
+    width:44px;
+    height:44px;
+    padding:0;
+    position: relative;
+    border-radius: 50%;
+    transition: background 0.25s ease;
+}
+.menuToggle:hover{
+    background: rgba(255,255,255,0.12);
+}
+.menuToggle:active{
+    background: rgba(255,255,255,0.2);
+}
+.menuToggle span{
+    display:block;
+    width:22px;
+    height:2.5px;
+    border-radius:2px;
+    background:white;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.25s ease, width 0.3s ease;
+}
+.menuToggle span:nth-child(1){
+    width: 22px;
+    transform: translate(-50%, calc(-50% - 7px));
+}
+.menuToggle span:nth-child(2){
+    width: 22px;
+    transform: translate(-50%, -50%);
+}
+.menuToggle span:nth-child(3){
+    width: 22px;
+    transform: translate(-50%, calc(-50% + 7px));
+}
+.headerWrapper.menuOpen .menuToggle span:nth-child(1){
+    width: 22px;
+    transform: translate(-50%, -50%) rotate(45deg);
+}
+.headerWrapper.menuOpen .menuToggle span:nth-child(2){
+    opacity: 0;
+    width: 0;
+}
+.headerWrapper.menuOpen .menuToggle span:nth-child(3){
+    width: 22px;
+    transform: translate(-50%, -50%) rotate(-45deg);
+}
+.headerLogo img {
+    width: 180px;
+    height: auto;
+}
+
+/* ── Navigation Links ── */
+.headerList{
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+.headerList ul{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: var(--space-lg);
+    list-style: none;
+}
+.headerList ul li{
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+.headerList ul li a,
+.headerList ul li span{
+    color: white;
+    text-decoration: none;
+    font-size: var(--text-small);
+    font-weight: 500;
+    display: inline-flex;
+    align-items: center;
+    height: 100%;
+    gap: 6px;
+    transition: opacity 0.2s ease;
+    white-space: nowrap;
+}
+.headerList ul li a:hover{
+    opacity: 0.8;
+}
+
+/* ── Auth Section (Desktop) ── */
+.headerAuth{
+    display: flex;
+    align-items: center;
+    height: 100%;
+    margin-left: var(--space-md);
+    padding-left: var(--space-md);
+    border-left: 1px solid rgba(255,255,255,0.2);
+}
+.headerUserActions{
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    height: 100%;
+}
+.headerUserProfile{
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: var(--text-small);
+    height: 100%;
+    transition: background 0.2s ease;
+}
+.headerUserProfile:hover{
+    background: rgba(255,255,255,0.08);
+}
+.headerAvatar{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid rgba(255,255,255,0.4);
+    flex-shrink: 0;
+}
+.headerAvatarInitials{
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--innovation), var(--integrity));
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: white;
+    border: 2px solid rgba(255,255,255,0.3);
+    flex-shrink: 0;
+    line-height: 1;
+    letter-spacing: -0.02em;
+}
+.headerUserName{
+    max-width: 140px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.headerSignOut{
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: rgba(255,255,255,0.7);
+    text-decoration: none;
+    font-size: 1.3rem;
+    font-weight: 500;
+    padding: 5px 12px;
+    border: 1px solid rgba(255,255,255,0.25);
+    border-radius: var(--radius-pill);
+    transition: all 0.2s ease;
+    white-space: nowrap;
+}
+.headerSignOut:hover{
+    background: rgba(255,255,255,0.1);
+    color: white;
+    border-color: rgba(255,255,255,0.4);
+}
+.headerSignIn{
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: white;
+    background: transparent;
+    text-decoration: none;
+    font-size: 1.3rem;
+    font-weight: 500;
+    padding: 5px 14px;
+    border: 1px solid rgba(255,255,255,0.35);
+    border-radius: var(--radius-pill);
+    transition: all 0.2s ease;
+    white-space: nowrap;
+}
+.headerSignIn:hover{
+    background: rgba(255,255,255,0.1);
+    border-color: rgba(255,255,255,0.6);
+    color: white;
+}
+
+/* ── Avatar Dropdown ── */
+.headerDropdown{
+    position: relative;
+}
+.headerDropdownTrigger{
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: var(--text-small);
+    height: 100%;
+    padding: 0 8px;
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-family: 'Poppins', sans-serif;
+    transition: background 0.2s ease;
+}
+.headerDropdownTrigger:hover{
+    background: rgba(255,255,255,0.08);
+}
+.headerDropdownArrow{
+    font-size: 1rem;
+    transition: transform 0.2s ease;
+    opacity: 0.7;
+}
+.headerDropdownArrow.open{
+    transform: rotate(180deg);
+}
+.headerDropdownMenu{
+    position: absolute;
+    top: 100%;
+    right: 0;
+    min-width: 220px;
+    background: white;
+    border-radius: var(--radius-md);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.2);
+    padding: 6px 0;
+    z-index: 1100;
+    animation: dropdownFadeIn 0.15s ease;
+    overflow: visible;
+}
+@keyframes dropdownFadeIn {
+    from { opacity: 0; transform: translateY(-6px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+.headerDropdownItem{
+    display: flex !important;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    height: auto !important;
+    padding: 11px 18px;
+    font-size: 1.4rem;
+    font-weight: 400 !important;
+    font-family: 'Poppins', sans-serif;
+    color: #333 !important;
+    background: none;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    white-space: normal !important;
+    transition: background 0.15s ease;
+    text-align: left;
+}
+.headerDropdownItem:hover{
+    background: #f5f5f5;
+}
+.headerDropdownDanger{
+    color: #e74c3c;
+}
+.headerDropdownDanger:hover{
+    background: rgba(231, 76, 60, 0.06);
+}
+.headerDropdownDivider{
+    height: 1px;
+    background: #eee;
+    margin: 4px 12px;
+}
+
+/* ── Delete Confirmation Modal ── */
+.deleteConfirmModal{
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.deleteConfirmBackdrop{
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(4px);
+}
+.deleteConfirmPanel{
+    position: relative;
+    z-index: 1;
+    background: white;
+    border-radius: var(--radius-lg);
+    padding: var(--space-xl);
+    max-width: 400px;
+    width: calc(100% - 32px);
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.3);
+}
+.deleteConfirmPanel h3{
+    font-size: var(--text-h3);
+    margin-bottom: var(--space-sm);
+    color: #e74c3c;
+}
+.deleteConfirmPanel p{
+    font-size: var(--text-small);
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: var(--space-lg);
+}
+.deleteConfirmActions{
+    display: flex;
+    gap: var(--space-sm);
+}
+.deleteConfirmCancel,
+.deleteConfirmDelete{
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: var(--radius-pill);
+    font-size: var(--text-small);
+    font-weight: 600;
+    cursor: pointer;
+    font-family: 'Poppins', sans-serif;
+    transition: all 0.2s ease;
+}
+.deleteConfirmCancel{
+    background: #f0f0f0;
+    color: #555;
+}
+.deleteConfirmCancel:hover{
+    background: #e0e0e0;
+}
+.deleteConfirmDelete{
+    background: #e74c3c;
+    color: white;
+}
+.deleteConfirmDelete:hover{
+    background: #c0392b;
+}
+.deleteConfirmDelete:disabled{
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* ── Tablet ── */
+@media screen and (max-width:1100px){
+    .headerWrapper{
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center;
+        height: auto;
+        gap: var(--space-lg);
+        padding: var(--space-lg);
+    }
+    .headerLogo img {
+        width: 160px;
+    }
+    .headerList{
+        height: auto;
+    }
+    .headerList ul{
+        flex-direction: column;
+        gap: var(--space-md);
+        align-items: flex-start;
+    }
+    .headerList ul li{
+        height: auto;
+    }
+    .headerList ul li a,
+    .headerList ul li span{
+        height: auto;
+    }
+    .headerAuth{
+        height: auto;
+        margin-left: 0;
+        padding-left: 0;
+        border-left: none;
+        padding-top: var(--space-md);
+        border-top: 1px solid rgba(255,255,255,0.15);
+        width: 100%;
+    }
+    .headerUserActions{
+        height: auto;
+    }
+    .headerDropdownTrigger{
+        height: auto;
+        padding: 8px 0;
+    }
+    .headerDropdownMenu{
+        position: static;
+        box-shadow: none;
+        background: rgba(255,255,255,0.08);
+        border-radius: var(--radius-sm);
+        margin-top: 4px;
+    }
+    .headerDropdownItem{
+        color: white;
+    }
+    .headerDropdownItem:hover{
+        background: rgba(255,255,255,0.1);
+    }
+    .headerDropdownDanger{
+        color: #ff8a80;
+    }
+    .headerDropdownDanger:hover{
+        background: rgba(255, 138, 128, 0.1);
+    }
+}
+
+/* ── Mobile ── */
+@media screen and (max-width:768px){
+    .headerWrapper{
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        height: 56px;
+        padding: 0 20px;
+    }
+    .headerLogo{
+        display: flex;
+        align-items: center;
+    }
+    .headerLogo img {
+        width: 140px;
+    }
+    .headerMenu{
+        position: relative;
+        margin-left: auto;
+        height: auto;
+    }
+    .menuToggle{
+        display: block;
+    }
+    .headerList{
+        position: fixed;
+        top: 0;
+        left: -100%;
+        height: 100vh;
+        width: 60%;
+        max-width: 300px;
+        background: linear-gradient(180deg, rgba(30, 34, 170, 0.98) 0%, rgba(46, 49, 146, 0.99) 100%);
+        backdrop-filter: blur(16px);
+        border-radius: 0 24px 24px 0;
+        padding: 80px var(--space-xl) var(--space-xl);
+        display: flex;
+        flex-direction: column;
+        z-index: 100;
+        box-shadow: 8px 0 42px rgba(0, 0, 0, 0.3);
+        transition: left 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+        overflow-y: auto;
+    }
+    .headerWrapper.menuOpen .headerList{
+        left: 0;
+    }
+    .headerList ul{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+    }
+    .headerList ul li{
+        height: auto;
+        width: 100%;
+    }
+    .headerList ul li a,
+    .headerList ul li span{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: auto;
+        padding: 16px 0;
+        font-size: 1.6rem;
+        font-weight: 500;
+        letter-spacing: 0.02em;
+        border-bottom: 1px solid rgba(255,255,255,0.12);
+    }
+    .headerList ul li:last-child{
+        border-bottom: none;
+    }
+    .headerList ul li a:hover{
+        background: rgba(255,255,255,0.06);
+    }
+    .headerList ul li:last-child{
+        border-bottom: none;
+    }
+    .headerList ul li a:hover{
+        background: rgba(255,255,255,0.06);
+    }
+    .headerAuth{
+        height: auto;
+        margin-left: 0;
+        padding-left: 0;
+        border-left: none;
+        border-bottom: none;
+        padding-top: var(--space-lg);
+        margin-top: auto;
+        width: 100%;
+    }
+    .headerUserActions{
+        height: auto;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .headerDropdownTrigger{
+        height: auto;
+        padding: 14px 0;
+        font-size: 1.5rem;
+        justify-content: center;
+        width: 100%;
+    }
+    .headerDropdownMenu{
+        position: static;
+        box-shadow: none;
+        background: rgba(255,255,255,0.04);
+        border-radius: var(--radius-sm);
+        margin-top: 8px;
+        padding: 4px 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .headerDropdownItem{
+        color: white;
+        padding: 14px 20px;
+        font-size: 1.4rem;
+        justify-content: center;
+        width: 100%;
+        text-align: center;
+    }
+    .headerDropdownItem svg{
+        display: none;
+    }
+    .headerDropdownItem:hover{
+        background: rgba(255,255,255,0.1);
+    }
+    .headerDropdownDivider{
+        display: none;
+    }
+    .headerDropdownDanger{
+        color: #ff8a80;
+    }
+    .headerDropdownDanger:hover{
+        background: rgba(255, 138, 128, 0.1);
+    }
+    .headerSignIn{
+        width: 100%;
+        justify-content: center;
+        padding: 14px 24px;
+        font-size: 1.5rem;
+        border: 1.5px solid rgba(255,255,255,0.4);
+        border-radius: var(--radius-pill);
+        background: rgba(255,255,255,0.08);
+    }
+    .headerSignIn:hover{
+        background: rgba(255,255,255,0.15);
+        border-color: rgba(255,255,255,0.6);
+    }
+    .menuToggle{
+        z-index: 200;
+    }
+}
+@media screen and (max-width:500px){
+    .headerWrapper{
+        padding: 0 var(--space-md);
+    }
+    .headerLogo img {
+        width: 120px;
+    }
+    .headerList{
+        width: 260px;
+        min-width: 200px;
+    }
+}

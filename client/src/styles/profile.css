@@ -1,0 +1,431 @@
+/* ── Profile Page ── */
+.profilePage {
+  padding: 100px var(--space-lg) 60px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.profilePage h1 {
+  margin-bottom: var(--space-xl);
+}
+
+/* ── Form ── */
+.profileForm {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+/* ── Sections ── */
+.profileSection {
+  background: white;
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+  margin-bottom: var(--space-lg);
+}
+
+.profileSectionHeader {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: var(--text-h5);
+  font-weight: 600;
+  color: var(--innovation);
+  margin-bottom: var(--space-lg);
+  padding-bottom: var(--space-md);
+  border-bottom: 1px solid #eee;
+}
+
+.profileSectionIcon {
+  font-size: 1.6rem;
+}
+
+/* ── Fields ── */
+.profileField {
+  margin-bottom: var(--space-md);
+}
+
+.profileField:last-child {
+  margin-bottom: 0;
+}
+
+.profileField label {
+  display: block;
+  font-size: var(--text-small);
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #444;
+}
+
+.profileFieldRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-md);
+}
+
+/* ── Input wrapper with icon ── */
+.profileInputWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.profileInputIcon {
+  position: absolute;
+  left: 14px;
+  font-size: 1.4rem;
+  color: #aaa;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.profileField input,
+.profileField select {
+  width: 100%;
+  padding: 12px 14px 12px 42px;
+  border: 1px solid #e0e0e0;
+  border-radius: var(--radius-sm);
+  font-size: 1.4rem;
+  font-family: 'Poppins', sans-serif;
+  background: #fafafa;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+  color: #333;
+}
+
+.profileField input:focus,
+.profileField select:focus {
+  border-color: var(--innovation);
+  box-shadow: 0 0 0 3px rgba(30, 34, 170, 0.08);
+  outline: none;
+  background: white;
+}
+
+.profileField input:disabled {
+  background: #f0f0f0;
+  cursor: not-allowed;
+  color: #777;
+}
+
+.profileField select {
+  cursor: pointer;
+  appearance: auto;
+}
+
+/* ── Messages ── */
+.profileMessage {
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius-sm);
+  font-size: var(--text-small);
+  margin-top: var(--space-sm);
+}
+
+.profileMessage.success {
+  background: rgba(60, 219, 192, 0.15);
+  color: #1a9a8a;
+  border: 1px solid rgba(60, 219, 192, 0.3);
+}
+
+.profileMessage.error {
+  background: rgba(255, 107, 107, 0.15);
+  color: #e74c3c;
+  border: 1px solid rgba(255, 107, 107, 0.3);
+}
+
+/* ── Submit ── */
+.profileSubmit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px 32px;
+  background: var(--innovation);
+  color: white;
+  border: none;
+  border-radius: var(--radius-pill);
+  font-size: var(--text-small);
+  font-weight: 600;
+  cursor: pointer;
+  font-family: 'Poppins', sans-serif;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  margin-top: var(--space-sm);
+  width: 100%;
+}
+
+.profileSubmit:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(30, 34, 170, 0.22);
+}
+
+.profileSubmit:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* ── Avatar ── */
+.profileAvatarRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-lg);
+}
+
+.profileAvatarPreview {
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #e8e8ff, #f0f0f0);
+  border: 3px solid #e0e0e0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  cursor: pointer;
+  position: relative;
+  flex-shrink: 0;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.profileAvatarPreview:hover {
+  border-color: var(--innovation);
+  transform: scale(1.03);
+}
+
+.profileAvatarPreview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.profileAvatarInitials {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: var(--innovation);
+  user-select: none;
+}
+
+.profileAvatarOverlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(30, 34, 170, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+  color: white;
+  font-size: 1.8rem;
+  border-radius: 50%;
+}
+
+.profileAvatarPreview:hover .profileAvatarOverlay {
+  opacity: 1;
+}
+
+.profileAvatarInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.profileAvatarHint {
+  font-size: 1.2rem;
+  color: #999;
+}
+
+.profileRemoveAvatar {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: none;
+  border: none;
+  color: #e74c3c;
+  font-size: 1.2rem;
+  cursor: pointer;
+  padding: 4px 0;
+  text-align: left;
+  font-family: 'Poppins', sans-serif;
+  margin-top: 2px;
+  transition: opacity 0.2s ease;
+}
+
+.profileRemoveAvatar:hover {
+  opacity: 0.7;
+}
+
+/* ── Responsive ── */
+@media (max-width: 560px) {
+  .profilePage {
+    padding: 80px var(--space-md) 40px;
+  }
+
+  .profileSection {
+    padding: var(--space-md);
+  }
+
+  .profileFieldRow {
+    grid-template-columns: 1fr;
+  }
+
+  .profileField input,
+  .profileField select {
+    font-size: 1.3rem;
+    padding: 10px 12px 10px 38px;
+  }
+
+  .profileInputIcon {
+    left: 12px;
+  }
+
+  .profileAvatarRow {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-md);
+  }
+}
+
+/* ── Crop Modal ── */
+.cropModal {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.cropBackdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(4px);
+}
+.cropPanel {
+  position: relative;
+  z-index: 1;
+  background: white;
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl);
+  max-width: 440px;
+  width: calc(100% - 32px);
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.3);
+}
+.cropPanel h3 {
+  font-size: var(--text-h3);
+  margin-bottom: 4px;
+}
+.cropHint {
+  font-size: var(--text-small);
+  color: #888;
+  margin-bottom: var(--space-md);
+}
+.cropViewport {
+  position: relative;
+  width: 280px;
+  height: 280px;
+  margin: 0 auto var(--space-md);
+  border-radius: 50%;
+  overflow: hidden;
+  background: #1a1a1a;
+  cursor: crosshair;
+  touch-action: none;
+}
+.cropImageWrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  will-change: transform;
+}
+.cropImageWrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+.cropCircle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border: 3px solid rgba(255, 255, 255, 0.7);
+  border-radius: 50%;
+  pointer-events: none;
+  box-shadow: 0 0 0 9999px rgba(0, 0, 0, 0.45);
+}
+.cropControls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-md);
+  margin-bottom: var(--space-md);
+}
+.cropZoomBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border: 1px solid #ddd;
+  border-radius: var(--radius-pill);
+  background: white;
+  cursor: pointer;
+  font-size: 1.3rem;
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+  transition: border-color 0.2s ease;
+}
+.cropZoomBtn:hover {
+  border-color: var(--innovation);
+}
+.cropScaleLabel {
+  font-size: var(--text-small);
+  font-weight: 600;
+  min-width: 40px;
+  text-align: center;
+  color: #555;
+}
+.cropActions {
+  display: flex;
+  gap: var(--space-sm);
+}
+.cropCancelBtn,
+.cropApplyBtn {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: var(--radius-pill);
+  font-size: var(--text-small);
+  font-weight: 600;
+  cursor: pointer;
+  font-family: 'Poppins', sans-serif;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: all 0.2s ease;
+}
+.cropCancelBtn {
+  background: #f0f0f0;
+  color: #555;
+}
+.cropCancelBtn:hover {
+  background: #e0e0e0;
+}
+.cropApplyBtn {
+  background: var(--innovation);
+  color: white;
+}
+.cropApplyBtn:hover {
+  background: #161a8a;
+}
+
+@media (max-width: 480px) {
+  .cropPanel {
+    padding: var(--space-lg);
+  }
+  .cropViewport {
+    width: 240px;
+    height: 240px;
+  }
+}
