@@ -3,259 +3,193 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>About Us</title>
+    <title>About Us · NEXI Network</title>
+    <script>try{var t=localStorage.getItem("nexiTheme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+    <link rel="stylesheet" href="../style/main.css" />
     <link rel="stylesheet" href="../style/aboutPage.css" />
-    <link rel="stylesheet" href="../style/header.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@100..900&display=swap"/>
-    <script src="../script/header.js"></script>
   </head>
   <body>
-    <header id="header">
-      <div class="headerContainer">
-        <div class="headerWrapper">
-          <div class="headerLogo">
-            <a href="../index.html">
-              <img src="../Assets/imgs/Logo.png" alt="NEXI Logo" />
-            </a>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="header">
+      <div class="container header-inner">
+        <a class="brand" href="../index.html"><img src="../Assets/imgs/Logo.png" alt="NEXI Network home" /></a>
+        <button id="menuToggle" class="icon-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="site-nav" id="siteNav" aria-label="Main">
+          <ul>
+            <li><a href="../index.html#board">Board</a></li>
+            <li><a href="../index.html#events">Events</a></li>
+            <li><a href="./gallery.html">Gallery</a></li>
+            <li><a href="./about.html" aria-current="page">About</a></li>
+            <li><a href="../index.html#contact">Contact</a></li>
+          </ul>
+          <div class="nav-actions">
+            <button type="button" class="icon-btn" data-theme-toggle aria-label="Switch to dark mode"></button>
+            <a class="btn btn-sm btn-primary" href="./login.html#signin" data-account>Sign in</a>
           </div>
-          <div class="headerMenu">
-            <button id="menuToggle" class="menuToggle" type="button" aria-label="Toggle menu">
-              <span></span>
-              <span></span>
-              <span></span>
-            </button>
-            <nav class="headerList" id="headerList">
-              <ul>
-                <li><a href="../index.html">Home</a></li>
-                <li><a href="../indexes/about.html">About</a></li>
-                <li><a href="./about.html">About</a></li>
-                <li><a href="">Newsfeed</a></li>
-                <li><a href="">Contact</a></li>
-              </ul>
-            </nav>
-          </div>
-        </div>
+        </nav>
       </div>
     </header>
-    <section class="about">
-      <div class="aboutPage">
+
+    <main id="main">
+      <section class="page-hero">
         <div class="container">
-          <div class="aboutWrapper">
-            <div class="aboutContent">
-              <h1>About Us</h1>
-              <h5>Forging the Core of Excellence and Innovation</h5>
-              <p>
-                <span id="Integrity">Integrity</span> 
-                <span id="bulletOne">•</span>
-                <span id="Innovation">Innovation</span> 
-                <span id ="bulletTwo">•</span>
-                <span id="Impact">Impact</span>
-              </p>
-            </div>
-          </div>
+          <p class="eyebrow">About us</p>
+          <h1>Forging the Core of Excellence and Innovation</h1>
+          <p class="lead">The Next Evolution Executives and Innovators' Network is the IT club building tomorrow's tech leaders today.</p>
+          <p class="values-line" aria-label="Integrity, Innovation, Impact">
+            <span>Integrity</span><span aria-hidden="true">•</span><span>Innovation</span><span aria-hidden="true">•</span><span>Impact</span>
+          </p>
         </div>
-      </div>
-    </section>  
-    <section class="cards">
-    <div class="card">
-      <h2>Our Mission</h2>
-      <div class="cardContent">
-        <p>
-          a. To nurture a dynamic network of future tech industry leaders and innovators committed
-          to excellence and integrity.</p>
-        <p>
-          b. To promote a research-driven mindset that leads to sustainable and impactful
-          technological advancements.
-        </p>
-        <p>
-          c. To serve as a catalyst for institutional and societal development through responsible
-          innovation and collaboration.
-        </p>
-      </div>
-      
-    </div>
+      </section>
 
-    <div class="card">
-      <h2>Our Vision</h2>
-      <div class="cardContent"><p id="visionText">
-       The organization aims to be at the forefront of innovation and excellence. The Next
-Evolution Executives and Innovators Network will become a nationally acknowledged
-organization that will foster young innovators and future industry leaders.
-      </p></div>
-      
-    </div>
-    </section>
-
-    <section id="teamSection">
-  <div class="teamContainer">
-    <h3 class="teamTitle">Meet the Executive Board</h3>
-
-    <div class="teamGrid">
-
-      <!-- Adviser -->
-      <div class="teamCard">
-        <div class="imageWrapper">
-          <img src="../Assets/imgs/member1.jpg" alt="Adviser">
+      <!-- Preamble -->
+      <section class="section">
+        <div class="container preamble">
+          <p class="eyebrow">Preamble</p>
+          <blockquote>
+            We, the members of the Next Evolution Executives and Innovators' Network, bounded together at the
+            center of common interests and principles, believing in the essence of integrity and excellence as
+            potential industry leaders, promoting research and development for sustainable technological
+            innovations, and establishing impacts to the Institution and the Organization, do hereby ordain and
+            promulgate this constitution so that our vision and mission be realized to the full extent.
+          </blockquote>
         </div>
-        <div class="cardInfo">
-          <div class="infoTop">
+      </section>
+
+      <!-- Mission & vision -->
+      <section class="section mv-section">
+        <div class="container mv-grid">
+          <article class="card mv-card">
+            <span class="mv-icon"><i class="fa-solid fa-bullseye" aria-hidden="true"></i></span>
+            <h2>Our Mission</h2>
+            <ol class="mission-list">
+              <li>To nurture a dynamic network of future tech industry leaders and innovators committed to excellence and integrity.</li>
+              <li>To promote a research-driven mindset that leads to sustainable and impactful technological advancements.</li>
+              <li>To serve as a catalyst for institutional and societal development through responsible innovation and collaboration.</li>
+            </ol>
+          </article>
+          <article class="card mv-card">
+            <span class="mv-icon"><i class="fa-solid fa-eye" aria-hidden="true"></i></span>
+            <h2>Our Vision</h2>
+            <p id="visionText">
+              The organization aims to be at the forefront of innovation and excellence. The Next Evolution Executives
+              and Innovators Network will become a nationally acknowledged organization that will foster young
+              innovators and future industry leaders.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Core values -->
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
             <div>
-              <h3>Name</h3>
-              <p>Adviser</p>
+              <p class="eyebrow">Core values</p>
+              <h2>What we stand for</h2>
             </div>
-            <a href="mailto:email@example.com" class="emailIcon">
-              <i class="fa-solid fa-envelope"></i>
-            </a>
+          </div>
+          <div class="values-grid">
+            <article class="card value-card" data-value="integrity">
+              <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+              <h3>Integrity</h3>
+              <p>We lead honestly and hold ourselves to the standards we expect from future industry leaders.</p>
+            </article>
+            <article class="card value-card" data-value="innovation">
+              <i class="fa-solid fa-lightbulb" aria-hidden="true"></i>
+              <h3>Innovation</h3>
+              <p>We promote research and development for sustainable technological innovation.</p>
+            </article>
+            <article class="card value-card" data-value="impact">
+              <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+              <h3>Impact</h3>
+              <p>We create lasting impact for the Institution, the Organization and the community.</p>
+            </article>
           </div>
         </div>
-      </div>
+      </section>
 
-      <!-- CEO -->
-      <div class="teamCard">
-        <div class="imageWrapper">
-          <img src="../Assets/imgs/member2.jpg" alt="CEO">
+      <!-- Executive board -->
+      <section class="board-showcase" id="teamSection" aria-labelledby="boardTitle">
+        <div class="container showcase-head">
+          <p class="eyebrow">Officers</p>
+          <h2 id="boardTitle">Meet the Executive Board</h2>
         </div>
-        <div class="cardInfo">
-          <div class="infoTop">
-            <div>
-              <h3>Name</h3>
-              <p>Chief Executive Officer</p>
+
+        <div class="container showcase-layout">
+          <!-- Positions (left rail) -->
+          <nav class="position-rail" aria-label="Executive board positions">
+            <ul id="positionList" role="tablist" aria-orientation="vertical"></ul>
+          </nav>
+
+          <!-- Selected officer -->
+          <div class="officer-stage" id="officerPanel" role="tabpanel" aria-live="polite">
+            <span class="officer-watermark" id="officerWatermark" aria-hidden="true"></span>
+
+            <figure class="officer-portrait">
+              <img id="officerPhoto" src="../Assets/imgs/wip pic.png" alt="" />
+            </figure>
+
+            <div class="officer-info">
+              <p class="officer-count" id="officerCount"></p>
+              <h3 class="officer-position" id="officerPosition"></h3>
+              <p class="officer-name"><span class="officer-name-label">Member</span><span id="officerName"></span></p>
+              <p class="officer-bio" id="officerBio"></p>
+              <blockquote class="officer-quote">
+                <p id="officerQuote"></p>
+              </blockquote>
+              <div class="officer-actions">
+                <a class="btn btn-sm btn-ghost officer-email" id="officerEmail" href="#"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Email</a>
+                <div class="officer-arrows">
+                  <button type="button" class="icon-btn" id="prevOfficer" aria-label="Previous officer"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
+                  <button type="button" class="icon-btn" id="nextOfficer" aria-label="Next officer"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
+                </div>
+              </div>
             </div>
-            <a href="mailto:email@example.com" class="emailIcon">
-              <i class="fa-solid fa-envelope"></i>
-            </a>
           </div>
         </div>
-      </div>
+      </section>
+    </main>
 
-      <!-- CIO -->
-      <div class="teamCard">
-        <div class="imageWrapper">
-          <img src="../Assets/imgs/member3.jpg" alt="CIO">
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <img src="../Assets/imgs/Logo.png" alt="NEXI Network" />
+          <p>The digital bulletin board of the Next Evolution Executives and Innovators' Network. Integrity · Innovation · Impact.</p>
         </div>
-        <div class="cardInfo">
-          <div class="infoTop">
-            <div>
-              <h3>Name</h3>
-              <p>Chief Innovations Officer</p>
-            </div>
-            <a href="mailto:email@example.com" class="emailIcon">
-              <i class="fa-solid fa-envelope"></i>
-            </a>
-          </div>
+        <div>
+          <h3>Explore</h3>
+          <ul class="footer-links">
+            <li><a href="../index.html#board">Bulletin board</a></li>
+            <li><a href="../index.html#events">Events</a></li>
+            <li><a href="./gallery.html">Gallery</a></li>
+            <li><a href="./about.html">About us</a></li>
+          </ul>
         </div>
-      </div>
-
-      <!-- CCO -->
-      <div class="teamCard">
-        <div class="imageWrapper">
-          <img src="../Assets/imgs/wip pic.png" alt="CCO">
-        </div>
-        <div class="cardInfo">
-          <div class="infoTop">
-            <div>
-              <h3>Name</h3>
-              <p>Chief Communications Officer</p>
-            </div>
-            <a href="mailto:email@example.com" class="emailIcon">
-              <i class="fa-solid fa-envelope"></i>
-            </a>
-          </div>
+        <div>
+          <h3>Reach us</h3>
+          <ul class="footer-contact">
+            <li><i class="fa-regular fa-envelope" aria-hidden="true"></i><a href="mailto:nexinetwork@outlook.com">nexinetwork@outlook.com</a></li>
+            <li><i class="fa-solid fa-phone" aria-hidden="true"></i><span>0909 999 9999</span></li>
+            <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><a href="https://maps.app.goo.gl/SzcF7a7cjjSJKN1Z6" target="_blank" rel="noopener">4000 Lopez Jaena St, San Pablo City, Laguna</a></li>
+          </ul>
         </div>
       </div>
-
-      <!-- CAO -->
-      <div class="teamCard">
-        <div class="imageWrapper">
-          <img src="../Assets/imgs/member5.jpg" alt="CAO">
-        </div>
-        <div class="cardInfo">
-          <div class="infoTop">
-            <div>
-              <h3>Name</h3>
-              <p>Chief Administrative Officer</p>
-            </div>
-            <a href="mailto:email@example.com" class="emailIcon">
-              <i class="fa-solid fa-envelope"></i>
-            </a>
-          </div>
-        </div>
+      <div class="container footer-bottom">
+        <span>© <span data-year>2026</span> NEXI Network</span>
+        <span>Made by the NEXI web team</span>
       </div>
+    </footer>
 
-      <!-- CFO -->
-      <div class="teamCard">
-        <div class="imageWrapper">
-          <img src="../Assets/imgs/does he know.jpg" alt="CFO">
-        </div>
-        <div class="cardInfo">
-          <div class="infoTop">
-            <div>
-              <h3>Name</h3>
-              <p>Chief Financial Officer</p>
-            </div>
-            <a href="mailto:email@example.com" class="emailIcon">
-              <i class="fa-solid fa-envelope"></i>
-            </a>
-          </div>
-        </div>
-      </div>
-
-      <!-- CMO -->
-      <div class="teamCard">
-        <div class="imageWrapper">
-          <img src="../Assets/imgs/member7.jpg" alt="CMO">
-        </div>
-        <div class="cardInfo">
-          <div class="infoTop">
-            <div>
-              <h3>Name</h3>
-              <p>Chief Marketing Officer</p>
-            </div>
-            <a href="mailto:email@example.com" class="emailIcon">
-              <i class="fa-solid fa-envelope"></i>
-            </a>
-          </div>
-        </div>
-      </div>
-
-      <!-- CHRO -->
-      <div class="teamCard">
-        <div class="imageWrapper">
-          <img src="../Assets/imgs/member8.jpg" alt="CHRO">
-        </div>
-        <div class="cardInfo">
-          <div class="infoTop">
-            <div>
-              <h3>Name</h3>
-              <p>Chief Human Resource Officer</p>
-            </div>
-            <a href="mailto:email@example.com" class="emailIcon">
-              <i class="fa-solid fa-envelope"></i>
-            </a>
-          </div>
-        </div>
-      </div>
-
-      <!-- CLO -->
-      <div class="teamCard">
-        <div class="imageWrapper">
-          <img src="../Assets/imgs/member9.jpg" alt="CLO">
-        </div>
-        <div class="cardInfo">
-          <div class="infoTop">
-            <div>
-              <h3>Name</h3>
-              <p>Chief Logistics Officer</p>
-            </div>
-            <a href="mailto:email@example.com" class="emailIcon">
-              <i class="fa-solid fa-envelope"></i>
-            </a>
-          </div>
-        </div>
-      </div>
-
-
+    <script src="../script/data.js"></script>
     <script src="../script/header.js"></script>
+    <script src="../script/about.js"></script>
   </body>
 </html>

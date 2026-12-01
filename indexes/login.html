@@ -1,98 +1,114 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NEXI Network - Login</title>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign in · NEXI Network</title>
+    <script>try{var t=localStorage.getItem("nexiTheme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+    <link rel="stylesheet" href="../style/main.css" />
     <link rel="stylesheet" href="../style/loginPage.css" />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@100..900&display=swap" />
-</head>
-<body>
-    <div class="main-bg">
-        <div class="card-container">
-            <!-- Sign Up Form -->
-            <div class="form-side signup-form" id="signupForm">
-                <a href="../index.html" class="back-link">‹ Back</a>
-                <h2>Sign Up</h2>
-                
-                <form>
-                    <div class="input-field">
-                        <label>Student No.</label>
-                        <input type="text" required>
-                    </div>
+  </head>
+  <body class="auth-page">
+    <main class="auth-shell" id="main">
+      <div class="auth-card">
+        <!-- Brand side -->
+        <aside class="auth-brand">
+          <a href="../index.html" class="auth-back"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Back to the board</a>
+          <img class="auth-logo" src="../Assets/imgs/Logo.png" alt="NEXI Network" />
+          <h1>Members get the full board.</h1>
+          <ul class="auth-perks">
+            <li><i class="fa-solid fa-lock-open" aria-hidden="true"></i> Read IT-exclusive announcements</li>
+            <li><i class="fa-solid fa-thumbtack" aria-hidden="true"></i> Keep track of posts you've read</li>
+            <li><i class="fa-regular fa-calendar-plus" aria-hidden="true"></i> Add club events to your calendar</li>
+          </ul>
+        </aside>
 
-                    <div class="row">
-                        <div class="input-field">
-                            <label>First name</label>
-                            <input type="text" required>
-                        </div>
-                        <div class="input-field">
-                            <label>Last name</label>
-                            <input type="text" required>
-                        </div>
-                    </div>
-
-                    <div class="row">
-                        <div class="input-field">
-                            <label>Middle initial</label>
-                            <input type="text">
-                        </div>
-                        <div class="input-field">
-                            <label>Suffix</label>
-                            <input type="text">
-                        </div>
-                    </div>
-
-                    <div class="input-field">
-                        <label>Password</label>
-                        <input type="password" required>
-                    </div>
-
-                    <div class="checkbox-field">
-                        <input type="checkbox" id="rememberMe1">
-                        <label for="rememberMe1">Remember me</label>
-                    </div>
-
-                    <button type="submit" class="submit-btn">Sign Up</button>
-                </form>
-
-                <p class="toggle-text">Already have an account? <button type="button" class="tab-toggle" data-tab="signin">Sign In</button></p>
+        <!-- Form side -->
+        <section class="auth-forms">
+          <div class="auth-top">
+            <div class="seg" role="group" aria-label="Choose form">
+              <button type="button" class="tab-toggle" data-tab="signin">Sign in</button>
+              <button type="button" class="tab-toggle" data-tab="signup">Sign up</button>
             </div>
+            <button type="button" class="icon-btn" data-theme-toggle aria-label="Switch to dark mode"></button>
+          </div>
 
-            <!-- Logo Center -->
-            <div class="logo-center">
-                <img src="../Assets/imgs/Logo.png" alt="NEXI Network Logo">
-            </div>
+          <!-- Sign In -->
+          <div class="form-side signin-form" id="signinForm">
+            <h2>Welcome back</h2>
+            <p class="muted form-sub">Sign in with your student number.</p>
+            <form>
+              <p class="form-message" role="alert" hidden></p>
+              <div class="field">
+                <label for="signinStudentNo">Student No.</label>
+                <input class="input" type="text" id="signinStudentNo" name="studentNo" autocomplete="username" required />
+              </div>
+              <div class="field">
+                <label for="signinPassword">Password</label>
+                <div class="password-wrap">
+                  <input class="input" type="password" id="signinPassword" name="password" autocomplete="current-password" required />
+                  <button type="button" class="reveal" aria-label="Show password" data-reveal="signinPassword"><i class="fa-regular fa-eye" aria-hidden="true"></i></button>
+                </div>
+              </div>
+              <div class="form-inline">
+                <label class="check"><input type="checkbox" id="rememberMe2" name="rememberMe" /> Remember me</label>
+                <a href="#" class="forgot-link">Forgot password?</a>
+              </div>
+              <button type="submit" class="btn btn-primary btn-block">Sign in</button>
+            </form>
+            <p class="toggle-text">Don't have an account? <button type="button" class="tab-toggle link-btn" data-tab="signup">Sign up</button></p>
+          </div>
 
-            <!-- Sign In Form -->
-            <div class="form-side signin-form hidden" id="signinForm">
-                <h2>Sign In</h2>
-                
-                <form>
-                    <div class="input-field">
-                        <label>Student No.</label>
-                        <input type="text" required>
-                    </div>
+          <!-- Sign Up -->
+          <div class="form-side signup-form hidden" id="signupForm">
+            <h2>Join the board</h2>
+            <p class="muted form-sub">Create an account with your student number.</p>
+            <form>
+              <p class="form-message" role="alert" hidden></p>
+              <div class="field">
+                <label for="signupStudentNo">Student No.</label>
+                <input class="input" type="text" id="signupStudentNo" name="studentNo" autocomplete="username" required />
+              </div>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="signupFirstName">First name</label>
+                  <input class="input" type="text" id="signupFirstName" name="firstName" autocomplete="given-name" required />
+                </div>
+                <div class="field">
+                  <label for="signupLastName">Last name</label>
+                  <input class="input" type="text" id="signupLastName" name="lastName" autocomplete="family-name" required />
+                </div>
+                <div class="field">
+                  <label for="signupMiddleInitial">Middle initial</label>
+                  <input class="input" type="text" id="signupMiddleInitial" name="middleInitial" maxlength="3" />
+                </div>
+                <div class="field">
+                  <label for="signupSuffix">Suffix</label>
+                  <input class="input" type="text" id="signupSuffix" name="suffix" maxlength="6" placeholder="Jr., III" />
+                </div>
+              </div>
+              <div class="field">
+                <label for="signupPassword">Password</label>
+                <div class="password-wrap">
+                  <input class="input" type="password" id="signupPassword" name="password" autocomplete="new-password" minlength="8" required aria-describedby="pwHint" />
+                  <button type="button" class="reveal" aria-label="Show password" data-reveal="signupPassword"><i class="fa-regular fa-eye" aria-hidden="true"></i></button>
+                </div>
+                <small id="pwHint" class="muted">At least 8 characters.</small>
+              </div>
+              <label class="check"><input type="checkbox" id="rememberMe1" name="rememberMe" /> Remember me</label>
+              <button type="submit" class="btn btn-primary btn-block">Create account</button>
+            </form>
+            <p class="toggle-text">Already have an account? <button type="button" class="tab-toggle link-btn" data-tab="signin">Sign in</button></p>
+          </div>
+        </section>
+      </div>
+    </main>
 
-                    <div class="input-field">
-                        <label>Password</label>
-                        <input type="password" required>
-                    </div>
-
-                    <div class="checkbox-field">
-                        <input type="checkbox" id="rememberMe2">
-                        <label for="rememberMe2">Remember me</label>
-                        <a href="#" class="forgot-link">Forgot Password?</a>
-                    </div>
-
-                    <button type="submit" class="submit-btn">Sign In</button>
-                </form>
-
-                <p class="toggle-text">Don't have an account? <button type="button" class="tab-toggle" data-tab="signup">Sign Up</button></p>
-            </div>
-        </div>
-    </div>
-
+    <script src="../script/header.js"></script>
     <script src="../script/login.js"></script>
-</body>
+  </body>
 </html>

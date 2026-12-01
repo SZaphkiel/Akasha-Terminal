@@ -1,198 +1,121 @@
-<!doctype html> <!-- walang gagalaw neto -sf, brb nakain lang-->
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>About Us</title> 
+    <title>Event Gallery · NEXI Network</title>
+    <script>try{var t=localStorage.getItem("nexiTheme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+    <link rel="stylesheet" href="../style/main.css" />
     <link rel="stylesheet" href="../style/galleryPage.css" />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Roboto:wght@100..900&display=swap"
-    />
   </head>
   <body>
-    <header id="header">
-      <div class="headerContainer">
-        <div class="headerWrapper">
-          <div class="headerLogo">
-            <a href="../index.html">
-              <img src="../Assets/imgs/Logo.png" alt="NEXI Logo" />
-            </a>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="header">
+      <div class="container header-inner">
+        <a class="brand" href="../index.html"><img src="../Assets/imgs/Logo.png" alt="NEXI Network home" /></a>
+        <button id="menuToggle" class="icon-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="site-nav" id="siteNav" aria-label="Main">
+          <ul>
+            <li><a href="../index.html#board">Board</a></li>
+            <li><a href="../index.html#events">Events</a></li>
+            <li><a href="./gallery.html" aria-current="page">Gallery</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="../index.html#contact">Contact</a></li>
+          </ul>
+          <div class="nav-actions">
+            <button type="button" class="icon-btn" data-theme-toggle aria-label="Switch to dark mode"></button>
+            <a class="btn btn-sm btn-primary" href="./login.html#signin" data-account>Sign in</a>
           </div>
-          <div class="headerMenu">
-            <button id="menuToggle" class="menuToggle" type="button" aria-label="Toggle menu">
-              <span></span>
-              <span></span>
-              <span></span>
-            </button>
-            <nav class="headerList" id="headerList">
-              <ul>
-                <li><a href="../index.html">Home</a></li>
-                <li><a href="./about.html">About</a></li>
-                <li><a href="">Newsfeed</a></li>
-                <li><a href="">Contact</a></li>
-              </ul>
-            </nav>
-          </div>
-        </div>
+        </nav>
       </div>
     </header>
-    <section class="about">
-      <div class="aboutPage">
+
+    <main id="main">
+      <section class="page-hero">
         <div class="container">
-          <div class="aboutWrapper">
-            <div class="aboutContent">
-              <h1>Event Gallery</h1>
-              <h5>Forging the Core of Excellence and Innovation</h5>
-              <p>
-                <span id="Integrity">Integrity</span> 
-                <span id="bulletOne">•</span>
-                <span id="Innovation">Innovation</span> 
-                <span id ="bulletTwo">•</span>
-                <span id="Impact">Impact</span>
-              </p>
+          <p class="eyebrow">Gallery</p>
+          <h1>Event Gallery</h1>
+          <p class="lead">Photos from NEXI events, programs and outreach. Pick an album to start browsing.</p>
+        </div>
+      </section>
+
+      <section class="section gallery-section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">Albums</p>
+              <h2>A.Y. 2024–2025</h2>
             </div>
           </div>
+
+          <div id="eventGrid" class="album-grid"></div>
+
+          <article id="eventViewer" class="viewer card" hidden aria-live="polite">
+            <header class="viewer-head">
+              <div>
+                <p class="eyebrow">Now viewing</p>
+                <h3 id="eventTitle"></h3>
+              </div>
+              <span id="eventCount" class="chip"></span>
+            </header>
+
+            <div class="viewer-body">
+              <figure class="viewer-main">
+                <div class="viewer-stage">
+                  <button type="button" id="prevPhoto" class="viewer-nav prev" aria-label="Previous photo"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
+                  <img id="mainImage" src="../Assets/imgs/wip pic.png" alt="" />
+                  <button type="button" id="nextPhoto" class="viewer-nav next" aria-label="Next photo"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
+                </div>
+                <figcaption id="mainCaption"></figcaption>
+              </figure>
+              <div id="thumbnailContainer" class="thumb-grid"></div>
+            </div>
+
+            <p id="eventDesc" class="viewer-desc"></p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <img src="../Assets/imgs/Logo.png" alt="NEXI Network" />
+          <p>The digital bulletin board of the Next Evolution Executives and Innovators' Network. Integrity · Innovation · Impact.</p>
+        </div>
+        <div>
+          <h3>Explore</h3>
+          <ul class="footer-links">
+            <li><a href="../index.html#board">Bulletin board</a></li>
+            <li><a href="../index.html#events">Events</a></li>
+            <li><a href="./gallery.html">Gallery</a></li>
+            <li><a href="./about.html">About us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Reach us</h3>
+          <ul class="footer-contact">
+            <li><i class="fa-regular fa-envelope" aria-hidden="true"></i><a href="mailto:nexinetwork@outlook.com">nexinetwork@outlook.com</a></li>
+            <li><i class="fa-solid fa-phone" aria-hidden="true"></i><span>0909 999 9999</span></li>
+            <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><a href="https://maps.app.goo.gl/SzcF7a7cjjSJKN1Z6" target="_blank" rel="noopener">4000 Lopez Jaena St, San Pablo City, Laguna</a></li>
+          </ul>
         </div>
       </div>
-    </section>
+      <div class="container footer-bottom">
+        <span>© <span data-year>2026</span> NEXI Network</span>
+        <span>Made by the NEXI web team</span>
+      </div>
+    </footer>
 
-    <!-- ================= GALLERY ================= -->
-
-    <section style="padding:40px; text-align:center;">
-
-      <h2>A.Y. 2024-2025</h2>
-
-      <table border="1" width="80%" align="center">
-
-        <tr>
-          <td><img src="../Assets/imgs/gallery/event01.png" onclick="showEvent(1)"></td>
-          <td><img src="../Assets/imgs/gallery/event02.png" onclick="showEvent(2)"></td>
-          <td><img src="../Assets/imgs/gallery/event03.png" onclick="showEvent(3)"></td>
-          <td><img src="../Assets/imgs/gallery/event04.png" onclick="showEvent(4)"></td>
-        </tr>
-
-        <tr>
-          <td><img src="../Assets/imgs/gallery/event05.png" onclick="showEvent(5)"></td>
-          <td><img src="../Assets/imgs/gallery/event06.png" onclick="showEvent(6)"></td>
-          <td><img src="../Assets/imgs/gallery/event07.png" onclick="showEvent(7)"></td>
-          <td><img src="../Assets/imgs/gallery/event08.png" onclick="showEvent(8)"></td>
-        </tr>
-
-        <tr>
-          <td><img src="../Assets/imgs/gallery/event09.png" onclick="showEvent(9)"></td>
-          <td><img src="../Assets/imgs/gallery/event10.png" onclick="showEvent(10)"></td>
-          <td></td>
-          <td></td>
-        </tr>
-
-      </table>
-
-      <br><br>
-
-      <table border="1" width="80%" align="center">
-
-        <tr>
-          <td colspan="2">
-            <h3 id="eventTitle">*event name*</h3>
-          </td>
-        </tr>
-
-        <tr>
-          <td width="70%">
-            <img id="mainImage" style="width:300px; height:300px;">
-            <p>*photo clicked from table on right*</p>
-          </td>
-
-          <td width="30%" id="thumbnailContainer"></td>
-        </tr>
-
-        <tr>
-          <td colspan="2">
-            <p id="eventDesc">*event description & details*</p>
-          </td>
-        </tr>
-
-      </table>
-
-    </section>
-
-    <!-- ================= SCRIPT ================= -->
-
-    <script>
-      function showEvent(num) {
-
-        const titles = {
-          1: "Trailblazers Event",
-          2: "Event 2",
-          3: "Event 3",
-          4: "Event 4",
-          5: "Event 5",
-          6: "Event 6",
-          7: "Event 7",
-          8: "Event 8",
-          9: "Event 9",
-          10: "Event 10"
-        };
-
-        const desc = {
-          1: "Trailblazers event description.",
-          2: "Description for Event 2",
-          3: "Description for Event 3",
-          4: "Description for Event 4",
-          5: "Description for Event 5",
-          6: "Description for Event 6",
-          7: "Description for Event 7",
-          8: "Description for Event 8",
-          9: "Description for Event 9",
-          10: "Description for Event 10"
-        };
-
-        const folders = {
-          1: "01_trailblazers",
-          2: "02_event",
-          3: "03_event",
-          4: "04_event",
-          5: "05_event",
-          6: "06_event",
-          7: "07_event",
-          8: "08_event",
-          9: "09_event",
-          10: "10_event"
-        };
-
-        document.getElementById("eventTitle").innerText = titles[num];
-        document.getElementById("eventDesc").innerText = desc[num];
-
-        const folder = folders[num];
-
-        const letters = ["a","b","c","d","e","f","g","h","i","j","k","l","m","n","o","p","q","r","s","t"];
-
-        let html = "<table border='1' width='100%'><tr>";
-
-        letters.forEach((letter, index) => {
-          html += `<td><img src="/Assets/imgs/gallery/${folder}/${letter}.jpg" onclick="changeImage(this.src)"></td>`;
-
-          if ((index + 1) % 4 === 0) {
-            html += "</tr><tr>";
-          }
-        });
-
-        html += "</tr></table>";
-
-        document.getElementById("thumbnailContainer").innerHTML = html;
-        document.getElementById("mainImage").src = "";
-      }
-
-      function changeImage(src) {
-        document.getElementById("mainImage").src = src;
-      }
-    </script>
-
-    <script
-      src="https://kit.fontawesome.com/e75db7a5dd.js"
-      crossorigin="anonymous"
-    ></script>
+    <script src="../script/data.js"></script>
     <script src="../script/header.js"></script>
+    <script src="../script/gallery.js"></script>
   </body>
 </html>
